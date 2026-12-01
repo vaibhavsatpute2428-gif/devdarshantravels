@@ -1,0 +1,38 @@
+en:
+  kind: intercity
+  order: 12
+  km: 1460
+  days: 3
+  confirm: false
+  fixedPrices: []
+  name: Nagpur
+  temple: City trip in Vidarbha
+  title: ""
+  description: ""
+  intro: Nagpur is Pune's major long-distance route into Vidarbha. It is well suited to a multi-day car trip, with the car and driver staying with you for the full itinerary.
+  driveTime: About 14 to 16 hours each way
+  tripLength: Three or more days
+  roads:
+    - name: Via Ahilyanagar and Akola
+      note: The usual route, with scheduled halts
+      stops: [Pune, Ahilyanagar, Aurangabad, Jalna, Akola, Nagpur]
+  tips:
+    - title: Plan a 3-day minimum.
+      text: A one-way journey is more than 700 km, so split the time into overnight stops.
+    - title: Confirm the return plan.
+      text: Tell us whether you need a round trip, a one-way drop or the car for several local days.
+  addons:
+    - name: Pench National Park
+      note: A detour for a wildlife holiday
+  faqs:
+    - q: Can this be a one-way drop?
+      a: Yes. Send the date and stop plan and we will quote a one-way or round-trip fare.
+  stops: []
+hi:
+  name: नागपुर
+  temple: विदर्भ में शहर यात्रा
+  intro: नागपुर पुणे से विदर्भ की ओर जाने वाला प्रमुख लंबी दूरी का मार्ग है। कार और ड्राइवर के पूरे कार्यक्रम में साथ रहने वाली यह यात्रा कई दिनों की योजना के लिए उपयुक्त है।
+mr:
+  name: नागपूर
+  temple: विदर्भातील शहर प्रवास
+  intro: नागपूर हे पुण्याहून विदर्भाकडे जाण्यासाठीचे प्रमुख लांब पल्ल्याचे ठिकाण आहे. गाडी आणि चालक संपूर्ण प्रवासात तुमच्यासोबत राहणाऱ्या या बहुदिवसीय प्रवासासाठी सोयीचे आहे.

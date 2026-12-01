@@ -1,0 +1,168 @@
+---
+import Layout from '../../components/Layout.astro';
+import Toran from '../../components/Toran.astro';
+import HeroScene from '../../components/HeroScene.astro';
+import Estimator from '../../components/Estimator.astro';
+import RouteBoard from '../../components/RouteBoard.astro';
+import StopsStrip from '../../components/StopsStrip.astro';
+import VehicleArt from '../../components/VehicleArt.astro';
+import Faq from '../../components/Faq.astro';
+import { getFares, getFaqs, getReviews, getRoutes, getSettings } from '../../lib/data';
+import { getGuides } from '../../lib/guides';
+import { faqLd } from '../../lib/seo';
+import { activeVehicles, formatInr, priceRoute, whatsappHref } from '../../lib/view';
+import { localeParams, pick, t, url, type Locale } from '../../lib/i18n';
+
+export function getStaticPaths() { return localeParams(); }
+const { locale } = Astro.props as { locale: Locale };
+
+const settings = getSettings();
+const fares = getFares();
+const all = getRoutes(locale);
+const routes = all.filter((r) => r.kind !== 'package');
+const packages = all.filter((r) => r.kind === 'package');
+const priceable = routes.filter((r) => r.km);
+const vehicles = activeVehicles(fares);
+const example = priceable[0];
+const examplePriced = example ? priceRoute(locale, example, fares)[0] : undefined;
+const actuals = fares.charges.filter((c) => c.active && c.show === 'actuals').map((c) => pick(c.name, locale));
+const faqs = getFaqs(locale);
+const reviews = getReviews();
+const ownGuides = getGuides(locale);
+const guides = (ownGuides.length ? ownGuides : getGuides('en')).slice(0, 3);
+const tagline = pick(settings.tagline, locale);
+---
+<Layout locale={locale} title={t(locale, 'home.title')} description={t(locale, 'home.description')} path="/" jsonLd={faqs.length ? [faqLd(faqs)] : []}>
+  <section class="hero">
+    <Toran />
+    <div class="wrap hero__in">
+      <div class="hero__copy">
+        <div class="hero__head">
+          <p class="brandline" lang={locale === 'en' ? 'mr' : locale}>॥ {locale === 'en' ? settings.tagline.mr : tagline} ॥</p>
+          <p class="eyebrow">{locale === 'en' && tagline ? `${tagline} · ` : ''}{t(locale, 'brand.eyebrow')}</p>
+          <h1>{t(locale, 'home.h1')}</h1>
+        </div>
+        <p class="lede hero__lede">{t(locale, 'home.sub')}</p>
+        <ul class="facts">
+          <li>{t(locale, 'home.fact1')}</li>
+          <li>{t(locale, 'home.fact2')}</li>
+          <li>{t(locale, 'home.fact3')}</li>
+        </ul>
+      </div>
+      <div class="hero__side">
+        <Estimator locale={locale} routes={priceable} fares={fares} settings={settings} />
+        <div class="posts" aria-hidden="true"><span></span><span></span></div>
+      </div>
+    </div>
+    <HeroScene />
+  </section>
+
+  <section class="section wrap" id="routes">
+    <div class="split" style="margin-bottom:32px">
+      <h2>{t(locale, 'routes.h2')}</h2>
+      <p class="soft">{t(locale, 'routes.sub')}</p>
+    </div>
+    <RouteBoard locale={locale} routes={routes} fares={fares} footText={t(locale, 'routes.elsewhere')} footHref={whatsappHref(locale, settings)} footLink={t(locale, 'cta.askFare')} />
+  </section>
+
+  <section class="section wrap" id="fares">
+    <div class="cards" style="gap:40px 64px;align-items:flex-start">
+      <div style="flex:1 1 400px">
+        <h2>{t(locale, 'fares.h2')}</h2>
+        <p class="soft" style="margin:20px 0 28px;max-width:520px">{t(locale, 'fares.sub')}</p>
+        <div class="cards">
+          {vehicles.map((v) => (
+            <div class="card car-card">
+              <VehicleArt seats={v.seats} />
+              <h3>{pick(v.name, locale)}</h3>
+              <p class="muted">{t(locale, 'fare.passengers', { n: v.seats })}</p>
+              <span class="num">{formatInr(v.ratePerKm)}<small> {t(locale, 'fare.perKm')}</small></span>
+            </div>
+          ))}
+        </div>
+        <p style="margin-top:24px"><a class="text-link" href={url(locale, '/fares/')}>{t(locale, 'nav.fares')} →</a></p>
+      </div>
+      {example && examplePriced?.result && examplePriced.text && (
+        <div class="card" style="flex:1 1 380px">
+          <p class="eyebrow" style="margin:0">{t(locale, 'fares.example')}</p>
+          <h3 style="font-size:30px;margin-top:6px">{t(locale, 'fares.exampleTitle', { name: example.name, car: examplePriced.name })}</h3>
+          <dl class="sum">
+            <dt>{examplePriced.text.kmLine.split(' = ')[0]}</dt><dd>{formatInr(examplePriced.result.base)}</dd>
+            {examplePriced.result.lines.filter((line) => line.amount > 0).map((line) => (
+              <><dt>{pick(fares.charges.find((c) => c.id === line.id)?.name, locale)}</dt><dd>{formatInr(line.amount)}</dd></>
+            ))}
+            <dt class="sum__total">{t(locale, 'fares.fare')}</dt><dd class="sum__total num">{examplePriced.text.total}</dd>
+          </dl>
+          {actuals.length > 0 && <p class="note"><strong>{t(locale, 'fares.atActuals')}:</strong> {actuals.join(', ')}</p>}
+        </div>
+      )}
+    </div>
+  </section>
+
+  {packages.length > 0 && (
+    <section class="section wrap" id="yatras">
+      <h2 style="max-width:720px">{t(locale, 'yatras.h2')}</h2>
+      <p class="soft" style="margin:20px 0 36px;max-width:620px">{t(locale, 'yatras.sub')}</p>
+      <div class="cards">
+        {packages.map((p, i) => (
+          <a class="card" href={url(locale, p.slug)} style={`text-decoration:none;color:inherit;${i === 0 ? 'flex-basis:100%' : ''}`}>
+            <div class="strip-head">
+              <h3 style="font-size:28px">{p.name}</h3>
+              <span>{t(locale, 'yatras.temples', { n: p.stops.length })}{p.tripLength && ` · ${p.tripLength}`}</span>
+            </div>
+            <StopsStrip stops={p.stops} yatra />
+          </a>
+        ))}
+      </div>
+      <p style="margin-top:24px"><a class="text-link" href={whatsappHref(locale, settings)}>{t(locale, 'yatras.cta')}</a></p>
+    </section>
+  )}
+
+  <section class="section wrap">
+    <h2>{t(locale, 'steps.h2')}</h2>
+    <ol class="steps">
+      <li><h3>{t(locale, 'steps.1t')}</h3><p>{t(locale, 'steps.1d')}</p></li>
+      <li><h3>{t(locale, 'steps.2t')}</h3><p>{t(locale, 'steps.2d')}</p></li>
+      <li><h3>{t(locale, 'steps.3t')}</h3><p>{t(locale, 'steps.3d')}</p></li>
+    </ol>
+  </section>
+
+  {reviews.length > 0 && (
+    <section class="section wrap" id="reviews">
+      <h2>{t(locale, 'reviews.h2')}</h2>
+      <div class="cards" style="margin-top:32px">
+        {reviews.slice(0, 6).map((r) => (
+          <blockquote class="card review" style="margin:0">
+            <p>{r.text}</p>
+            <footer>{r.name}{r.trip && <span class="muted"> · {r.trip}</span>}</footer>
+          </blockquote>
+        ))}
+      </div>
+      {settings.googleReviewUrl && <p style="margin-top:24px"><a class="text-link" href={settings.googleReviewUrl} rel="noopener">{t(locale, 'reviews.cta')}</a></p>}
+    </section>
+  )}
+
+  {guides.length > 0 && (
+    <section class="section wrap" id="guides">
+      <div class="cards" style="gap:32px 64px">
+        <div style="flex:1 1 300px">
+          <h2>{t(locale, 'guides.h2')}</h2>
+          <p class="soft" style="margin-top:20px">{t(locale, 'guides.sub')}</p>
+          <p style="margin-top:20px"><a class="text-link" href={url(locale, '/guides/')}>{t(locale, 'guides.all')} →</a></p>
+        </div>
+        <div class="glist">
+          {guides.map((g) => (
+            <a href={url(g.lang, `/guides/${g.slug}/`)} lang={g.lang}><span>{g.season}</span><b>{g.title}</b></a>
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+
+  {faqs.length > 0 && (
+    <section class="section wrap wrap--narrow" id="faq">
+      <h2 style="margin-bottom:28px">{t(locale, 'faq.h2')}</h2>
+      <Faq items={faqs} />
+    </section>
+  )}
+</Layout>

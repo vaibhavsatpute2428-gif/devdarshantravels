@@ -1,0 +1,71 @@
+en:
+  pageAddress: shirdi-shani-shingnapur-from-pune
+  kind: package
+  order: 21
+  km: ""
+  days: 1
+  confirm: false
+  chant: ॐ साई राम
+  fixedPrices: []
+  name: Shirdi and Shani Shingnapur
+  temple: ""
+  title: ""
+  description: ""
+  intro: The two temples are about 70 km apart, so they fit into one trip. Most families go out by the Nagar road, see Shani Shingnapur first and reach Shirdi by afternoon.
+  driveTime: ""
+  tripLength: Same day or overnight
+  roads: []
+  tips:
+    - title: Decide the order by the day of the week.
+      text: On a Saturday, see Shani Shingnapur early before the queue builds. On a Thursday, go to Shirdi first.
+    - title: One long day or two easy ones.
+      text: The round trip is possible in a day with a start before sunrise. A night in Shirdi lets you attend an aarti.
+  addons: []
+  faqs:
+    - q: Can both temples be done in one day?
+      a: Yes, with a start before sunrise.
+    - q: Which temple comes first?
+      a: Usually Shani Shingnapur, then Shirdi. Tell us your day of travel and we suggest the order.
+  stops: [Shani Shingnapur, Shirdi]
+hi:
+  name: शिर्डी और शनि शिंगणापुर
+  temple: ""
+  title: ""
+  description: ""
+  intro: दोनों मंदिर एक-दूसरे से लगभग 70 किमी दूर हैं, इसलिए एक ही यात्रा में हो जाते हैं। ज़्यादातर परिवार नगर रोड से जाते हैं, पहले शनि शिंगणापुर के दर्शन करते हैं और दोपहर तक शिर्डी पहुँचते हैं।
+  driveTime: ""
+  tripLength: उसी दिन वापसी या एक रात का ठहराव
+  roads: []
+  tips:
+    - title: क्रम सप्ताह के दिन के हिसाब से तय करें।
+      text: शनिवार हो तो कतार बढ़ने से पहले सुबह शनि शिंगणापुर जाएँ। गुरुवार हो तो पहले शिर्डी जाएँ।
+    - title: एक लंबा दिन या दो आसान दिन।
+      text: सूर्योदय से पहले निकलने पर आना-जाना एक दिन में हो सकता है। शिर्डी में एक रात रुकने पर आरती में शामिल हो सकते हैं।
+  addons: []
+  faqs:
+    - q: क्या दोनों मंदिर एक दिन में हो सकते हैं?
+      a: हाँ, सूर्योदय से पहले निकलने पर।
+    - q: पहले कौन-सा मंदिर?
+      a: आम तौर पर पहले शनि शिंगणापुर, फिर शिर्डी। यात्रा का दिन बताएँ, हम क्रम सुझा देंगे।
+  stops: [शनि शिंगणापुर, शिर्डी]
+mr:
+  name: शिर्डी आणि शनि शिंगणापूर
+  temple: ""
+  title: ""
+  description: ""
+  intro: दोन्ही मंदिरे एकमेकांपासून साधारण 70 किमी अंतरावर आहेत, त्यामुळे एकाच प्रवासात होतात. बहुतेक कुटुंबे नगर रस्त्याने जातात, आधी शनि शिंगणापूरचे दर्शन घेतात आणि दुपारपर्यंत शिर्डीला पोहोचतात.
+  driveTime: ""
+  tripLength: त्याच दिवशी परत किंवा एक रात्र मुक्काम
+  roads: []
+  tips:
+    - title: क्रम वारानुसार ठरवा.
+      text: शनिवार असेल तर रांग वाढण्यापूर्वी सकाळीच शनि शिंगणापूरला जा. गुरुवार असेल तर आधी शिर्डीला जा.
+    - title: एक लांबचा दिवस किंवा दोन निवांत दिवस.
+      text: सूर्योदयापूर्वी निघाल्यास जाऊन-येऊन एका दिवसात होते. शिर्डीत एक रात्र मुक्काम केल्यास आरतीला उपस्थित राहता येते.
+  addons: []
+  faqs:
+    - q: दोन्ही मंदिरे एका दिवसात होतील का?
+      a: हो, सूर्योदयापूर्वी निघाल्यास.
+    - q: आधी कोणते मंदिर?
+      a: बहुधा आधी शनि शिंगणापूर, मग शिर्डी. प्रवासाचा वार सांगा, आम्ही क्रम सुचवतो.
+  stops: [शनि शिंगणापूर, शिर्डी]

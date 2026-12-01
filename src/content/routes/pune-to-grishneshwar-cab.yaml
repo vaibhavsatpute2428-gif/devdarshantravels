@@ -1,0 +1,119 @@
+en:
+  pageAddress: pune-to-grishneshwar-cab
+  kind: temple
+  order: 6
+  km: 531
+  days: 1
+  confirm: false
+  chant: ॐ नमः शिवाय
+  fixedPrices: []
+  name: Grishneshwar
+  temple: Jyotirlinga at Verul, near Ellora
+  title: ""
+  description: ""
+  intro: Grishneshwar at Verul is counted as the twelfth Jyotirlinga, and it stands a few minutes from the Ellora Caves. Most travellers see both, so this trip is best with a night's stay.
+  driveTime: About 6 hours each way
+  tripLength: Overnight recommended
+  roads:
+    - name: Via Ahilyanagar and Chhatrapati Sambhajinagar
+      note: The usual road
+      stops: [Pune, Ranjangaon, Ahilyanagar, Chhatrapati Sambhajinagar, Verul]
+    - name: With Shirdi and Shani Shingnapur
+      note: Three temples, two days
+      stops: [Pune, Shirdi, Shani Shingnapur, Chhatrapati Sambhajinagar, Verul]
+  tips:
+    - title: Men enter the sanctum bare-chested.
+      text: This is the temple's custom for the inner shrine. Carry a bag for shirts.
+    - title: The Ellora Caves are closed on Tuesdays.
+      text: If you want to see the caves, pick another day.
+    - title: Shravan Mondays and Mahashivratri are the busiest.
+      text: On those days, reach the temple early in the morning.
+  addons:
+    - name: Ellora Caves
+      note: Next to the temple; allow three hours
+    - name: Daulatabad Fort
+      note: On the road from Chhatrapati Sambhajinagar
+    - name: Bhadra Maruti, Khultabad
+      note: A few kilometres from Verul
+  faqs:
+    - q: Can we go and return the same day?
+      a: It is possible, but it means about twelve hours in the car. A night in Chhatrapati Sambhajinagar or Verul makes it a comfortable trip.
+    - q: Can we see Ellora and the temple on the same day?
+      a: Yes. They are next to each other. Remember that the caves are closed on Tuesdays.
+    - q: Can we add Shirdi?
+      a: Yes. Shirdi, Shani Shingnapur and Grishneshwar fit well into two days.
+  stops: []
+hi:
+  name: घृष्णेश्वर
+  temple: वेरुल में ज्योतिर्लिंग, एलोरा के पास
+  title: ""
+  description: ""
+  intro: वेरुल का घृष्णेश्वर बारहवाँ ज्योतिर्लिंग माना जाता है और एलोरा की गुफाओं से कुछ ही मिनट की दूरी पर है। ज़्यादातर यात्री दोनों देखते हैं, इसलिए यह यात्रा एक रात रुककर करना बेहतर है।
+  driveTime: एक तरफ़ लगभग 6 घंटे
+  tripLength: एक रात रुकना बेहतर
+  roads:
+    - name: अहिल्यानगर और छत्रपति संभाजीनगर होकर
+      note: आम रास्ता
+      stops: [पुणे, रांजणगांव, अहिल्यानगर, छत्रपति संभाजीनगर, वेरुल]
+    - name: शिर्डी और शनि शिंगणापुर के साथ
+      note: तीन मंदिर, दो दिन
+      stops: [पुणे, शिर्डी, शनि शिंगणापुर, छत्रपति संभाजीनगर, वेरुल]
+  tips:
+    - title: पुरुष गर्भगृह में बिना कमीज़ के जाते हैं।
+      text: यह मंदिर के गर्भगृह की परंपरा है। कमीज़ रखने के लिए एक थैला साथ रखें।
+    - title: एलोरा की गुफाएँ मंगलवार को बंद रहती हैं।
+      text: गुफाएँ देखनी हों तो कोई और दिन चुनें।
+    - title: श्रावण के सोमवार और महाशिवरात्रि पर सबसे ज़्यादा भीड़ रहती है।
+      text: उन दिनों सुबह जल्दी मंदिर पहुँचें।
+  addons:
+    - name: एलोरा की गुफाएँ
+      note: मंदिर के बगल में; तीन घंटे रखें
+    - name: दौलताबाद क़िला
+      note: छत्रपति संभाजीनगर से आने वाली सड़क पर
+    - name: भद्रा मारुति, खुलताबाद
+      note: वेरुल से कुछ किलोमीटर
+  faqs:
+    - q: क्या हम उसी दिन जाकर लौट सकते हैं?
+      a: हो सकता है, पर इसका मतलब गाड़ी में लगभग बारह घंटे हैं। छत्रपति संभाजीनगर या वेरुल में एक रात रुकने से यात्रा आरामदायक हो जाती है।
+    - q: क्या एलोरा और मंदिर एक ही दिन देख सकते हैं?
+      a: हाँ। दोनों पास-पास हैं। ध्यान रखें कि गुफाएँ मंगलवार को बंद रहती हैं।
+    - q: क्या शिर्डी जोड़ सकते हैं?
+      a: हाँ। शिर्डी, शनि शिंगणापुर और घृष्णेश्वर दो दिनों में अच्छी तरह हो जाते हैं।
+  stops: []
+mr:
+  name: घृष्णेश्वर
+  temple: वेरूळ येथील ज्योतिर्लिंग, लेण्यांजवळ
+  title: ""
+  description: ""
+  intro: वेरूळचे घृष्णेश्वर हे बारावे ज्योतिर्लिंग मानले जाते आणि ते वेरूळ लेण्यांपासून काही मिनिटांच्या अंतरावर आहे. बहुतेक प्रवासी दोन्ही पाहतात, म्हणून हा प्रवास एक रात्र मुक्काम करून करणे चांगले.
+  driveTime: एका बाजूने साधारण 6 तास
+  tripLength: एक रात्र मुक्काम चांगला
+  roads:
+    - name: अहिल्यानगर आणि छत्रपती संभाजीनगर मार्गे
+      note: नेहमीचा रस्ता
+      stops: [पुणे, रांजणगाव, अहिल्यानगर, छत्रपती संभाजीनगर, वेरूळ]
+    - name: शिर्डी आणि शनि शिंगणापूरसह
+      note: तीन मंदिरे, दोन दिवस
+      stops: [पुणे, शिर्डी, शनि शिंगणापूर, छत्रपती संभाजीनगर, वेरूळ]
+  tips:
+    - title: पुरुष गाभाऱ्यात उघड्या अंगाने जातात.
+      text: ही मंदिराच्या गाभाऱ्याची प्रथा आहे. शर्ट ठेवण्यासाठी एक पिशवी सोबत ठेवा.
+    - title: वेरूळ लेणी मंगळवारी बंद असतात.
+      text: लेणी पाहायची असतील तर दुसरा दिवस निवडा.
+    - title: श्रावणी सोमवार आणि महाशिवरात्रीला सर्वाधिक गर्दी असते.
+      text: त्या दिवशी सकाळी लवकर मंदिरात पोहोचा.
+  addons:
+    - name: वेरूळ लेणी
+      note: मंदिराच्या शेजारी; तीन तास धरा
+    - name: दौलताबाद किल्ला
+      note: छत्रपती संभाजीनगरहून येणाऱ्या रस्त्यावर
+    - name: भद्रा मारुती, खुलताबाद
+      note: वेरूळपासून काही किलोमीटर
+  faqs:
+    - q: त्याच दिवशी जाऊन परत येता येईल का?
+      a: शक्य आहे, पण म्हणजे गाडीत साधारण बारा तास. छत्रपती संभाजीनगर किंवा वेरूळमध्ये एक रात्र मुक्काम केल्यास प्रवास आरामदायी होतो.
+    - q: लेणी आणि मंदिर एकाच दिवशी पाहता येईल का?
+      a: हो. दोन्ही शेजारी आहेत. लेणी मंगळवारी बंद असतात हे लक्षात ठेवा.
+    - q: शिर्डी जोडता येईल का?
+      a: हो. शिर्डी, शनि शिंगणापूर आणि घृष्णेश्वर दोन दिवसांत छान बसतात.
+  stops: []

@@ -1,0 +1,119 @@
+en:
+  pageAddress: pune-to-shirdi-cab
+  kind: temple
+  order: 1
+  km: 361
+  days: 1
+  confirm: false
+  chant: ॐ साई राम
+  fixedPrices: []
+  name: Shirdi
+  temple: Sai Baba Samadhi Mandir
+  title: ""
+  description: ""
+  intro: Door pickup in Pune or Pimpri-Chinchwad, darshan at the Sai Baba Samadhi Mandir, and back home. Most families do it in one day.
+  driveTime: About 4 to 5 hours each way
+  tripLength: Same day or overnight
+  roads:
+    - name: Via Sangamner, on the Nashik highway
+      note: Usual from Pimpri-Chinchwad
+      stops: [Pune, Chakan, Narayangaon, Alephata, Sangamner, Shirdi]
+    - name: Via Ahilyanagar, on the Nagar road
+      note: Passes Ranjangaon Ganpati
+      stops: [Pune, Ranjangaon, Shirur, Ahilyanagar, Rahuri, Shirdi]
+  tips:
+    - title: Leave early.
+      text: A start before sunrise gets you to Shirdi by mid-morning and home the same night.
+    - title: Thursdays are the busiest day of the week.
+      text: Ram Navami, Guru Purnima and Vijayadashami draw the biggest crowds of the year.
+    - title: Check timings before you travel.
+      text: Aarti times and darshan passes are set by the Shri Saibaba Sansthan Trust and can change.
+  addons:
+    - name: Shani Shingnapur
+      note: About 70 km from Shirdi, usually on the way back
+    - name: Nashik and Trimbakeshwar
+      note: Nashik is about 90 km from Shirdi; plan an overnight stay
+    - name: Ranjangaon Ganpati
+      note: On the Nagar road, a short stop on the way out
+  faqs:
+    - q: Can we go and come back the same day?
+      a: Yes. With an early start most families have darshan and are home the same night. Tell us if you would rather stay overnight.
+    - q: Which car should we take?
+      a: Up to four passengers fit in the sedan. For five to seven, or if elders need more room, take the 7-seater.
+    - q: Can we add Shani Shingnapur?
+      a: Yes. Tell us when you book and we quote one fare for both temples.
+  stops: []
+hi:
+  name: शिर्डी
+  temple: साईं बाबा समाधि मंदिर
+  title: ""
+  description: ""
+  intro: पुणे या पिंपरी-चिंचवड में आपके घर से पिकअप, साईं बाबा समाधि मंदिर में दर्शन और वापस घर। ज़्यादातर परिवार यह यात्रा एक ही दिन में कर लेते हैं।
+  driveTime: एक तरफ़ लगभग 4 से 5 घंटे
+  tripLength: उसी दिन वापसी या एक रात का ठहराव
+  roads:
+    - name: संगमनेर होकर, नाशिक हाईवे से
+      note: पिंपरी-चिंचवड से आम रास्ता
+      stops: [पुणे, चाकण, नारायणगांव, आळेफाटा, संगमनेर, शिर्डी]
+    - name: अहिल्यानगर होकर, नगर रोड से
+      note: रास्ते में रांजणगांव गणपति
+      stops: [पुणे, रांजणगांव, शिरूर, अहिल्यानगर, राहुरी, शिर्डी]
+  tips:
+    - title: जल्दी निकलें।
+      text: सूर्योदय से पहले निकलने पर आप सुबह तक शिर्डी पहुँच जाते हैं और उसी रात घर लौट सकते हैं।
+    - title: गुरुवार को सबसे ज़्यादा भीड़ रहती है।
+      text: राम नवमी, गुरु पूर्णिमा और विजयादशमी पर साल की सबसे बड़ी भीड़ होती है।
+    - title: निकलने से पहले समय जाँच लें।
+      text: आरती का समय और दर्शन पास श्री साईंबाबा संस्थान ट्रस्ट तय करता है और ये बदल सकते हैं।
+  addons:
+    - name: शनि शिंगणापुर
+      note: शिर्डी से लगभग 70 किमी, आम तौर पर वापसी में
+    - name: नाशिक और त्र्यंबकेश्वर
+      note: नाशिक शिर्डी से लगभग 90 किमी है; एक रात रुकने की योजना बनाएँ
+    - name: रांजणगांव गणपति
+      note: नगर रोड पर, जाते समय छोटा पड़ाव
+  faqs:
+    - q: क्या हम उसी दिन जाकर लौट सकते हैं?
+      a: हाँ। सुबह जल्दी निकलने पर ज़्यादातर परिवार दर्शन करके उसी रात घर पहुँच जाते हैं। रात रुकना चाहें तो हमें बता दें।
+    - q: कौन-सी गाड़ी लें?
+      a: चार यात्रियों तक के लिए सेडान ठीक है। पाँच से सात यात्री हों या बुज़ुर्गों को ज़्यादा जगह चाहिए तो 7-सीटर लें।
+    - q: क्या शनि शिंगणापुर भी जोड़ सकते हैं?
+      a: हाँ। बुकिंग के समय बता दें, हम दोनों मंदिरों का एक ही किराया बताएँगे।
+  stops: []
+mr:
+  name: शिर्डी
+  temple: साईबाबा समाधी मंदिर
+  title: ""
+  description: ""
+  intro: पुणे किंवा पिंपरी-चिंचवडमध्ये तुमच्या दारातून पिकअप, साईबाबा समाधी मंदिरात दर्शन आणि परत घरी. बहुतेक कुटुंबे ही यात्रा एका दिवसात करतात.
+  driveTime: एका बाजूने साधारण 4 ते 5 तास
+  tripLength: त्याच दिवशी परत किंवा एक रात्र मुक्काम
+  roads:
+    - name: संगमनेर मार्गे, नाशिक महामार्गाने
+      note: पिंपरी-चिंचवडहून नेहमीचा रस्ता
+      stops: [पुणे, चाकण, नारायणगाव, आळेफाटा, संगमनेर, शिर्डी]
+    - name: अहिल्यानगर मार्गे, नगर रस्त्याने
+      note: वाटेत रांजणगाव गणपती
+      stops: [पुणे, रांजणगाव, शिरूर, अहिल्यानगर, राहुरी, शिर्डी]
+  tips:
+    - title: लवकर निघा.
+      text: सूर्योदयापूर्वी निघाल्यास सकाळपर्यंत शिर्डीला पोहोचता येते आणि त्याच रात्री घरी परतता येते.
+    - title: गुरुवारी सर्वाधिक गर्दी असते.
+      text: रामनवमी, गुरुपौर्णिमा आणि विजयादशमीला वर्षातील सर्वात मोठी गर्दी होते.
+    - title: निघण्यापूर्वी वेळा तपासा.
+      text: आरतीच्या वेळा आणि दर्शन पास श्री साईबाबा संस्थान ट्रस्ट ठरवते आणि त्या बदलू शकतात.
+  addons:
+    - name: शनि शिंगणापूर
+      note: शिर्डीपासून साधारण 70 किमी, बहुधा परतीच्या वाटेवर
+    - name: नाशिक आणि त्र्यंबकेश्वर
+      note: नाशिक शिर्डीपासून साधारण 90 किमी; एक रात्र मुक्कामाचे नियोजन करा
+    - name: रांजणगाव गणपती
+      note: नगर रस्त्यावर, जाताना छोटा थांबा
+  faqs:
+    - q: त्याच दिवशी जाऊन परत येता येईल का?
+      a: हो. पहाटे निघाल्यास बहुतेक कुटुंबे दर्शन घेऊन त्याच रात्री घरी पोहोचतात. रात्री मुक्काम करायचा असल्यास आम्हाला सांगा.
+    - q: कोणती गाडी घ्यावी?
+      a: चार प्रवाशांपर्यंत सेडान पुरेशी आहे. पाच ते सात प्रवासी असतील किंवा ज्येष्ठांना जास्त जागा हवी असेल तर 7-सीटर घ्या.
+    - q: शनि शिंगणापूरही जोडता येईल का?
+      a: हो. बुकिंग करताना सांगा, आम्ही दोन्ही मंदिरांचे एकच भाडे सांगू.
+  stops: []

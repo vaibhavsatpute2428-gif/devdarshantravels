@@ -1,0 +1,83 @@
+en:
+  pageAddress: ashtavinayak-yatra-from-pune
+  kind: package
+  order: 20
+  km: ""
+  days: 2
+  confirm: false
+  chant: गणपती बाप्पा मोरया
+  fixedPrices: []
+  name: Ashtavinayak yatra
+  temple: ""
+  title: ""
+  description: ""
+  intro: The eight Ganpati temples around Pune, visited in the traditional order that begins at Morgaon. We plan the two days so that the long drives fall early in the day.
+  driveTime: ""
+  tripLength: Usually 2 days
+  roads: []
+  tips:
+    - title: Tradition asks you to begin and end at Morgaon.
+      text: If you want to keep to the full custom, tell us and we add the return to Morgaon.
+    - title: Lenyadri has a climb.
+      text: The temple is in a hill cave reached by close to 300 steps. Tell us if anyone in the group cannot climb.
+    - title: Sankashti and Angarki Chaturthi are busy.
+      text: Queues are longer at every temple on those days.
+  addons: []
+  faqs:
+    - q: How many days does Ashtavinayak take?
+      a: Two days is the usual plan from Pune, with one night's stay on the way. It can be stretched to three for a slower pace.
+    - q: Can it be done in one day?
+      a: Not comfortably. The eight temples are spread over three districts.
+    - q: Does the fare include our stay and meals?
+      a: No. The fare is for the car and driver. Your stay and meals are yours to choose and pay for.
+  stops: [Morgaon, Siddhatek, Pali, Mahad, Theur, Lenyadri, Ozar, Ranjangaon]
+hi:
+  name: अष्टविनायक यात्रा
+  temple: ""
+  title: ""
+  description: ""
+  intro: पुणे के आसपास के आठ गणपति मंदिर, मोरगांव से शुरू होने वाले पारंपरिक क्रम में। हम दो दिनों की योजना ऐसे बनाते हैं कि लंबा सफ़र दिन की शुरुआत में पड़े।
+  driveTime: ""
+  tripLength: आम तौर पर 2 दिन
+  roads: []
+  tips:
+    - title: परंपरा के अनुसार यात्रा मोरगांव से शुरू होकर वहीं पूरी होती है।
+      text: पूरी परंपरा निभानी हो तो हमें बताएँ, हम मोरगांव की वापसी जोड़ देते हैं।
+    - title: लेण्याद्रि में चढ़ाई है।
+      text: मंदिर पहाड़ी की गुफा में है, जहाँ लगभग 300 सीढ़ियाँ चढ़नी पड़ती हैं। समूह में कोई चढ़ नहीं सकता हो तो हमें बताएँ।
+    - title: संकष्टी और अंगारकी चतुर्थी पर भीड़ रहती है।
+      text: उन दिनों हर मंदिर में कतारें लंबी होती हैं।
+  addons: []
+  faqs:
+    - q: अष्टविनायक में कितने दिन लगते हैं?
+      a: पुणे से आम तौर पर दो दिन, रास्ते में एक रात के ठहराव के साथ। आराम से करना हो तो तीन दिन भी रखे जा सकते हैं।
+    - q: क्या यह एक दिन में हो सकता है?
+      a: आराम से नहीं। आठों मंदिर तीन ज़िलों में फैले हैं।
+    - q: क्या किराए में ठहरना और खाना शामिल है?
+      a: नहीं। किराया गाड़ी और ड्राइवर का है। ठहरना और खाना आप अपनी पसंद से चुनते और चुकाते हैं।
+  stops: [मोरगांव, सिद्धटेक, पाली, महड, थेऊर, लेण्याद्रि, ओझर, रांजणगांव]
+mr:
+  name: अष्टविनायक यात्रा
+  temple: ""
+  title: ""
+  description: ""
+  intro: पुण्याभोवतालची आठ गणपती मंदिरे, मोरगावपासून सुरू होणाऱ्या पारंपरिक क्रमाने. लांबचा प्रवास दिवसाच्या सुरुवातीला येईल अशा रीतीने आम्ही दोन दिवसांचे नियोजन करतो.
+  driveTime: ""
+  tripLength: बहुधा 2 दिवस
+  roads: []
+  tips:
+    - title: परंपरेनुसार यात्रा मोरगावला सुरू होऊन तिथेच पूर्ण होते.
+      text: संपूर्ण प्रथा पाळायची असल्यास सांगा, आम्ही मोरगावची परतफेरी जोडतो.
+    - title: लेण्याद्रीला चढण आहे.
+      text: मंदिर डोंगरातील लेण्यात आहे आणि जवळपास 300 पायऱ्या चढाव्या लागतात. गटातील कोणाला चढणे शक्य नसल्यास आम्हाला सांगा.
+    - title: संकष्टी आणि अंगारकी चतुर्थीला गर्दी असते.
+      text: त्या दिवशी प्रत्येक मंदिरात रांगा लांब असतात.
+  addons: []
+  faqs:
+    - q: अष्टविनायकाला किती दिवस लागतात?
+      a: पुण्याहून बहुधा दोन दिवस, वाटेत एका रात्रीच्या मुक्कामासह. निवांत करायचे असल्यास तीन दिवसही ठेवता येतात.
+    - q: एका दिवसात होईल का?
+      a: आरामात नाही. आठ मंदिरे तीन जिल्ह्यांत पसरलेली आहेत.
+    - q: भाड्यात मुक्काम आणि जेवण समाविष्ट आहे का?
+      a: नाही. भाडे गाडी आणि चालकाचे आहे. मुक्काम आणि जेवण तुम्ही तुमच्या पसंतीने निवडता आणि त्याचा खर्च तुमचा.
+  stops: [मोरगाव, सिद्धटेक, पाली, महड, थेऊर, लेण्याद्री, ओझर, रांजणगाव]

@@ -1,0 +1,33 @@
+---
+import Layout from '../../../components/Layout.astro';
+import Toran from '../../../components/Toran.astro';
+import { getGuides } from '../../../lib/guides';
+import { localeParams, t, url, type Locale } from '../../../lib/i18n';
+
+export function getStaticPaths() { return localeParams(); }
+const { locale } = Astro.props as { locale: Locale };
+const guides = getGuides(locale);
+const english = locale === 'en' ? [] : getGuides('en');
+---
+<Layout locale={locale} title={t(locale, 'guides.title')} description={t(locale, 'guides.description')} path="/guides/">
+  <section class="rhero">
+    <Toran />
+    <div class="wrap" style="padding-block:clamp(32px,5vw,56px)">
+      <h1>{t(locale, 'guides.h2')}</h1>
+      <p class="lede" style="margin-top:20px">{t(locale, 'guides.sub')}</p>
+    </div>
+  </section>
+  <section class="section wrap wrap--narrow">
+    {guides.length > 0 && (
+      <div class="glist">
+        {guides.map((g) => <a href={url(g.lang, `/guides/${g.slug}/`)}><span>{g.season}</span><b>{g.title}</b></a>)}
+      </div>
+    )}
+    {guides.length === 0 && <p class="lede">{t(locale, 'guides.none')}</p>}
+    {guides.length === 0 && english.length > 0 && (
+      <div class="glist" style="margin-top:28px" lang="en">
+        {english.map((g) => <a href={url('en', `/guides/${g.slug}/`)}><span>{g.season}</span><b>{g.title}</b></a>)}
+      </div>
+    )}
+  </section>
+</Layout>

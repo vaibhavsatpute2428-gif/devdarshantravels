@@ -1,0 +1,17 @@
+---
+import Layout from '../components/Layout.astro';
+import Toran from '../components/Toran.astro';
+import { LOCALES, LOCALE_NAMES, t, url } from '../lib/i18n';
+---
+<Layout locale="en" title={t('en', 'notfound.title')} description={t('en', 'notfound.sub')} path="/404/" alternates={[]} fallbackPath="/" noindex>
+  <section class="rhero">
+    <Toran />
+    <div class="wrap wrap--narrow" style="padding-block:clamp(48px,8vw,96px)">
+      <h1>{t('en', 'notfound.h1')}</h1>
+      {LOCALES.map((l) => <p class="lede" lang={l} style="margin-top:20px">{t(l, 'notfound.sub')}</p>)}
+      <div class="btn-row btn-row--auto" style="margin-top:32px">
+        {LOCALES.map((l) => <a class="btn btn--outline" href={url(l, '/routes/')} lang={l}>{t(l, 'nav.routes')} · {LOCALE_NAMES[l]}</a>)}
+      </div>
+    </div>
+  </section>
+</Layout>

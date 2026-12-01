@@ -1,0 +1,37 @@
+---
+import Layout from '../../components/Layout.astro';
+import Toran from '../../components/Toran.astro';
+import { getSettings } from '../../lib/data';
+import { shortPhone, telHref, whatsappHref } from '../../lib/view';
+import { localeParams, pick, t, type Locale } from '../../lib/i18n';
+
+export function getStaticPaths() { return localeParams(); }
+const { locale } = Astro.props as { locale: Locale };
+const settings = getSettings();
+const social = [['Instagram', settings.instagram], ['Facebook', settings.facebook], ['YouTube', settings.youtube], ['Google', settings.googleProfileUrl]].filter(([, href]) => href);
+---
+<Layout locale={locale} title={t(locale, 'contact.title')} description={t(locale, 'contact.description')} path="/contact/">
+  <section class="rhero">
+    <Toran />
+    <div class="wrap wrap--narrow" style="padding-block:clamp(32px,5vw,56px)">
+      <h1>{t(locale, 'contact.h1')}</h1>
+      <p class="lede" style="margin-top:20px">{t(locale, 'contact.sub')}</p>
+      <div class="btn-row btn-row--auto" style="margin-top:28px">
+        <a class="btn btn--yellow" style="border-color:var(--ink)" href={whatsappHref(locale, settings)}>{t(locale, 'cta.whatsapp')}</a>
+        <a class="btn btn--outline" href={telHref(settings)}>{t(locale, 'cta.call', { phone: shortPhone(settings) })}</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap wrap--narrow">
+    <dl class="keyfacts" style="margin:0;flex-direction:column;gap:24px">
+      <div><dt>{t(locale, 'contact.phone')}</dt><dd><a href={telHref(settings)}>{settings.phone}</a></dd></div>
+      {settings.email && <div><dt>{t(locale, 'contact.email')}</dt><dd><a href={`mailto:${settings.email}`}>{settings.email}</a></dd></div>}
+      <div><dt>{t(locale, 'contact.area')}</dt><dd>{pick(settings.serviceArea, locale)}</dd></div>
+      {settings.address && <div><dt>{t(locale, 'contact.address')}</dt><dd>{settings.address}</dd></div>}
+      {settings.hours && <div><dt>{t(locale, 'contact.hours')}</dt><dd>{settings.hours}</dd></div>}
+      {social.length > 0 && (
+        <div><dt>{t(locale, 'contact.follow')}</dt><dd>{social.map(([name, href], i) => <>{i > 0 && ' · '}<a href={href} rel="noopener">{name}</a></>)}</dd></div>
+      )}
+    </dl>
+  </section>
+</Layout>

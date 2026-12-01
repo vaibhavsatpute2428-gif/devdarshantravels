@@ -1,0 +1,39 @@
+# General questions shown on the home page. Do not type fares here:
+# the fare answers on the site are worked out from the rates automatically.
+items:
+  - en:
+      q: Is the estimate the final fare?
+      a: It is the starting figure. We confirm the final fare with you on WhatsApp or by phone before you book.
+    hi:
+      q: क्या अनुमान ही अंतिम किराया है?
+      a: यह शुरुआती रक़म है। बुकिंग से पहले हम व्हाट्सऐप या फ़ोन पर आपसे अंतिम किराया पक्का करते हैं।
+    mr:
+      q: अंदाज हेच अंतिम भाडे आहे का?
+      a: ही सुरुवातीची रक्कम आहे. बुकिंगपूर्वी आम्ही व्हॉट्सॲपवर किंवा फोनवर तुमच्याशी अंतिम भाडे निश्चित करतो.
+  - en:
+      q: Can you plan several temples, or a yatra outside Maharashtra?
+      a: Yes. Ashtavinayak, Jyotirlinga circuits, multi-temple trips and yatras outside the state are all possible. Send your dates and group size and we plan the route.
+    hi:
+      q: क्या आप कई मंदिरों की या महाराष्ट्र के बाहर की यात्रा की योजना बना सकते हैं?
+      a: हाँ। अष्टविनायक, ज्योतिर्लिंग परिक्रमा, कई मंदिरों की यात्रा और राज्य के बाहर की यात्राएँ, सब संभव हैं। अपनी तारीख़ें और यात्रियों की संख्या भेजें, हम रास्ता तय करेंगे।
+    mr:
+      q: अनेक मंदिरांची किंवा महाराष्ट्राबाहेरील यात्रा आखून देता का?
+      a: हो. अष्टविनायक, ज्योतिर्लिंग परिक्रमा, अनेक मंदिरांचे प्रवास आणि राज्याबाहेरील यात्रा, सर्व शक्य आहे. तुमच्या तारखा आणि प्रवाशांची संख्या पाठवा, आम्ही मार्ग ठरवतो.
+  - en:
+      q: Where do you pick up from?
+      a: From your door, anywhere in Pune and Pimpri-Chinchwad. Send the pickup point when you book.
+    hi:
+      q: आप कहाँ से पिकअप करते हैं?
+      a: आपके घर से, पुणे और पिंपरी-चिंचवड में कहीं से भी। बुकिंग के समय पिकअप की जगह भेज दें।
+    mr:
+      q: पिकअप कुठून करता?
+      a: तुमच्या दारातून, पुणे आणि पिंपरी-चिंचवडमध्ये कुठूनही. बुकिंग करताना पिकअपचे ठिकाण पाठवा.
+  - en:
+      q: Do you only do temple trips?
+      a: No. The same cars and rates apply to any city-to-city trip from Pune.
+    hi:
+      q: क्या आप सिर्फ़ मंदिरों की यात्राएँ कराते हैं?
+      a: नहीं। पुणे से किसी भी शहर की यात्रा के लिए यही गाड़ियाँ और यही दरें लागू हैं।
+    mr:
+      q: तुम्ही फक्त मंदिरांचेच प्रवास करता का?
+      a: नाही. पुण्याहून कोणत्याही शहराच्या प्रवासासाठी याच गाड्या आणि हेच दर लागू आहेत.

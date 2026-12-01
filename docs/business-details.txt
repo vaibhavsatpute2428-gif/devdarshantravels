@@ -1,0 +1,54 @@
+DEV DARSHAN TRAVELS - BUSINESS DETAILS
+Fill in what you can and put this file in the zip. Leave a line blank if it
+does not apply. Do NOT write any passwords anywhere in this file.
+
+=== 1. BUSINESS ===
+Business name as it should appear:
+Owner name (only if you want it shown on the site):
+Year the business started:
+Office address (or "no office - pickup only"):
+Areas you pick up from (e.g. Pune city, Pimpri-Chinchwad, Hinjewadi...):
+Working hours (e.g. 24 hours / 6 am to 11 pm):
+Phone and WhatsApp number (currently 93099 74672):
+Email (if any):
+Instagram link:
+Facebook / YouTube links (if any):
+Google Business Profile link (if you have one):
+GST number (only if you want it shown):
+Languages your drivers speak:
+
+=== 2. CARS ===
+For each car you run, one line:
+Model | Seats | AC yes/no | Luggage (bags) | Rate per km
+1.
+2.
+3.
+
+=== 3. FARE RULES ===
+The current site adds Rs 1,000 to every fare. What is it for?
+Driver allowance per day (Rs):
+Driver night charge, if separate (Rs):
+Minimum km billed per day (e.g. 300, or "none"):
+Tolls and parking: included in your price, or paid by customer at actuals?
+Extra charge for night driving (10 pm - 6 am), if any:
+Waiting charge, if any:
+Do you do one-way drops? If yes, rate per km:
+Advance payment needed to confirm a booking (Rs or %):
+Cancellation rule (e.g. free up to 24 hours before):
+Payment methods (UPI / cash / card):
+
+=== 4. ROUTES AND PACKAGES ===
+Routes you do most often (top 10):
+Any fixed package prices you already quote (e.g. Ashtavinayak 2 days sedan Rs ...):
+Places outside Maharashtra you have taken customers to:
+
+=== 5. YOUR STORY (for the About page) ===
+A few lines in your own words - why you started, how long you have been
+driving, roughly how many trips or customers so far:
+
+=== 6. ACCOUNTS (answers only - no passwords) ===
+GitHub repository link for the current site:
+Is the repository public or private?
+Roughly when was the Netlify account created (month and year)?
+Where was the domain devdarshan.vip bought (GoDaddy, Namecheap...)?
+Is Google Search Console set up for the site? yes / no / don't know

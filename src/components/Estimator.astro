@@ -1,0 +1,106 @@
+---
+// The fare estimator, drawn as a green highway board. It is rendered with a
+// correct fare at build time; the script only makes the choices live.
+import type { Fares, RouteView, Settings } from '../lib/data';
+import { activeVehicles, altName, estimatorConfig, formatInr, priceRoute, shortPhone, telHref, whatsappHref } from '../lib/view';
+import { pick, t, type Locale } from '../lib/i18n';
+
+interface Props {
+  locale: Locale;
+  routes: RouteView[];
+  fares: Fares;
+  settings: Settings;
+  /** Set on a route page: the destination is fixed and the chooser is hidden. */
+  fixed?: RouteView;
+}
+const { locale, routes, fares, settings, fixed } = Astro.props;
+const list = fixed ? [fixed] : routes;
+const first = list[0];
+const config = estimatorConfig(locale, list, fares, settings);
+const vehicles = activeVehicles(fares);
+const priced = first ? priceRoute(locale, first, fares)[0] : undefined;
+const alt = first ? altName(first, locale) : { text: '', lang: 'en' as Locale };
+const uid = fixed ? 'r' : 'h';
+const waDefault = first
+  ? whatsappHref(locale, settings, { name: first.name, isYatra: first.kind === 'package', km: first.km, car: priced?.name, days: config.showDays ? first.days : null, total: priced?.text?.total ?? null })
+  : whatsappHref(locale, settings);
+---
+<form class="board est" data-estimator data-config={JSON.stringify(config)} data-fixed-slug={fixed?.slug} aria-label={t(locale, 'est.label')}>
+  <div class="board__in">
+    {!fixed && (
+      <>
+        <div class="est__head">
+          <h2 class="est__title">{t(locale, 'est.from')} <span aria-hidden="true">→</span> <span data-est-name>{first?.name}</span></h2>
+          <span class="est__alt" data-est-alt lang={alt.lang}>{alt.text}</span>
+        </div>
+        <p class="est__chant" data-est-chant lang="mr" hidden={!first?.chant}>{first?.chant && `॥ ${first.chant} ॥`}</p>
+        <fieldset>
+          <legend>{t(locale, 'est.whereTo')}</legend>
+          <div class="chips">
+            {list.map((r, i) => (
+              <label class="chip"><input type="radio" name="dest" value={r.slug} checked={i === 0} /><span>{r.name}</span></label>
+            ))}
+            <label class="chip"><input type="radio" name="dest" value="other" /><span>{t(locale, 'est.other')}</span></label>
+          </div>
+          <div class="est__other" data-est-other hidden>
+            <label>{t(locale, 'est.otherPlace')}<input type="text" name="place" autocomplete="off" /></label>
+            <label>{t(locale, 'est.otherKm')}<input type="number" name="otherkm" min="1" max="9999" inputmode="numeric" /></label>
+          </div>
+        </fieldset>
+      </>
+    )}
+    <div class="est__row">
+      <fieldset class="est__car">
+        <legend>{t(locale, 'est.car')}</legend>
+        <div class="chips chips--fill">
+          {vehicles.map((v, i) => (
+            <label class="chip">
+              <input type="radio" name="car" value={v.id} checked={i === 0} />
+              <span>{pick(v.name, locale)}<small>{formatInr(v.ratePerKm)} {t(locale, 'fare.perKm')}</small></span>
+            </label>
+          ))}
+        </div>
+      </fieldset>
+      {config.showDays && (
+        <div>
+          <span class="est__label" id={`${uid}-days`}>{t(locale, 'est.days')}</span>
+          <div class="stepper" role="group" aria-labelledby={`${uid}-days`}>
+            <button type="button" data-est-minus aria-label={t(locale, 'est.fewerDays')}>−</button>
+            <output data-est-days>{first?.days ?? 1}</output>
+            <button type="button" data-est-plus aria-label={t(locale, 'est.moreDays')}>+</button>
+          </div>
+        </div>
+      )}
+      <div class="est__date">
+        <label class="est__label" for={`${uid}-date`}>{t(locale, 'est.date')}</label>
+        <input id={`${uid}-date`} type="date" name="date" />
+      </div>
+    </div>
+    <div class="est__result" aria-live="polite">
+      <div>
+        <div class="est__label" data-est-label>{priced?.text ? t(locale, 'est.total') : ''}</div>
+        <div class:list={['num', 'est__total', { 'est__total--ask': !priced?.text }]} data-est-total>{priced?.text ? priced.text.total : t(locale, 'est.askTitle')}</div>
+      </div>
+      <div class="est__lines" data-est-lines>
+        {priced?.text ? (
+          <>
+            <div>{priced.text.kmLine}</div>
+            {priced.text.chargeLines.map((line) => <div>{line}</div>)}
+            {priced.text.note && <div class="on-soft">{priced.text.note}</div>}
+            {priced.text.actualsLine && <div class="on-soft">{priced.text.actualsLine}</div>}
+          </>
+        ) : (
+          <div>{fixed?.kind === 'package' ? t(locale, 'pkg.fareNote') : t(locale, 'est.askNote')}</div>
+        )}
+      </div>
+    </div>
+    <div class="btn-row">
+      <a class="btn btn--yellow" data-est-wa href={waDefault}>{t(locale, 'cta.whatsapp')}</a>
+      <a class="btn btn--on-green" href={telHref(settings)}>{t(locale, 'cta.call', { phone: shortPhone(settings) })}</a>
+    </div>
+  </div>
+</form>
+
+<script>
+  import '../scripts/estimator.ts';
+</script>

@@ -1,0 +1,119 @@
+en:
+  pageAddress: pune-to-tuljapur-cab
+  kind: temple
+  order: 7
+  km: 727
+  days: 1
+  confirm: true
+  chant: आई राजा उदो उदो
+  fixedPrices: []
+  name: Tuljapur
+  temple: Tulja Bhavani Mandir
+  title: ""
+  description: ""
+  intro: Tulja Bhavani is the family deity of countless Maharashtrian homes, and the goddess Chhatrapati Shivaji Maharaj worshipped. Tuljapur is the longest of our regular routes, so it is usually an overnight trip.
+  driveTime: About 7 hours each way
+  tripLength: Overnight recommended
+  roads:
+    - name: Via Solapur, on the Solapur highway
+      note: The usual road
+      stops: [Pune, Indapur, Tembhurni, Solapur, Tuljapur]
+    - name: With Pandharpur on the way
+      note: Two temples, two days
+      stops: [Pune, Tembhurni, Pandharpur, Solapur, Tuljapur]
+  tips:
+    - title: Navratri is the great festival.
+      text: Tuesdays, Fridays and full-moon days are busy all year.
+    - title: Many families come for a kuldevi visit.
+      text: After a wedding or a birth, families bring offerings for the goddess. Tell us if you need extra time at the temple.
+    - title: Plan the night.
+      text: With about seven hours each way, a stay in Tuljapur or Solapur keeps the trip comfortable for elders and children.
+  addons:
+    - name: Pandharpur
+      note: On the way; the most common pairing
+    - name: Akkalkot
+      note: Swami Samarth Maharaj's math, beyond Solapur
+    - name: Siddheshwar, Solapur
+      note: The lake temple in Solapur city
+  faqs:
+    - q: Can we do Tuljapur in one day?
+      a: It is a very long day. We suggest leaving the previous evening or staying one night.
+    - q: Can we cover Tuljapur, Pandharpur and Akkalkot together?
+      a: Yes, in two to three days. Send your dates and we plan the order of temples.
+    - q: Is the fare for the car or per person?
+      a: For the car. The sedan carries up to four passengers and the 7-seater up to seven.
+  stops: []
+hi:
+  name: तुलजापुर
+  temple: तुलजा भवानी मंदिर
+  title: ""
+  description: ""
+  intro: तुलजा भवानी महाराष्ट्र के अनगिनत परिवारों की कुलदेवी हैं, और वही देवी जिनकी छत्रपति शिवाजी महाराज आराधना करते थे। तुलजापुर हमारे नियमित रूटों में सबसे लंबा है, इसलिए यह आम तौर पर एक रात रुकने वाली यात्रा होती है।
+  driveTime: एक तरफ़ लगभग 7 घंटे
+  tripLength: एक रात रुकना बेहतर
+  roads:
+    - name: सोलापुर होकर, सोलापुर हाईवे से
+      note: आम रास्ता
+      stops: [पुणे, इंदापुर, टेंभुर्णी, सोलापुर, तुलजापुर]
+    - name: रास्ते में पंढरपुर के साथ
+      note: दो मंदिर, दो दिन
+      stops: [पुणे, टेंभुर्णी, पंढरपुर, सोलापुर, तुलजापुर]
+  tips:
+    - title: नवरात्रि सबसे बड़ा उत्सव है।
+      text: मंगलवार, शुक्रवार और पूर्णिमा को साल भर भीड़ रहती है।
+    - title: कई परिवार कुलदेवी के दर्शन के लिए आते हैं।
+      text: विवाह या संतान के जन्म के बाद परिवार देवी के लिए भेंट लाते हैं। मंदिर में ज़्यादा समय चाहिए तो हमें बता दें।
+    - title: रात के ठहराव की योजना बनाएँ।
+      text: एक तरफ़ लगभग सात घंटे लगते हैं, इसलिए तुलजापुर या सोलापुर में रुकने से बुज़ुर्गों और बच्चों के लिए यात्रा आरामदायक रहती है।
+  addons:
+    - name: पंढरपुर
+      note: रास्ते में; सबसे आम जोड़
+    - name: अक्कलकोट
+      note: स्वामी समर्थ महाराज का मठ, सोलापुर के आगे
+    - name: सिद्धेश्वर, सोलापुर
+      note: सोलापुर शहर में तालाब के बीच का मंदिर
+  faqs:
+    - q: क्या तुलजापुर एक दिन में हो सकता है?
+      a: दिन बहुत लंबा हो जाता है। हम पिछली शाम निकलने या एक रात रुकने की सलाह देते हैं।
+    - q: क्या तुलजापुर, पंढरपुर और अक्कलकोट एक साथ हो सकते हैं?
+      a: हाँ, दो से तीन दिनों में। अपनी तारीख़ें भेजें, हम मंदिरों का क्रम तय करते हैं।
+    - q: किराया गाड़ी का है या प्रति व्यक्ति?
+      a: गाड़ी का। सेडान में चार और 7-सीटर में सात यात्री तक बैठ सकते हैं।
+  stops: []
+mr:
+  name: तुळजापूर
+  temple: तुळजाभवानी मंदिर
+  title: ""
+  description: ""
+  intro: तुळजाभवानी ही महाराष्ट्रातील असंख्य घरांची कुलदेवता, आणि छत्रपती शिवाजी महाराजांची आराध्य देवी. तुळजापूर हा आमच्या नेहमीच्या मार्गांपैकी सर्वात लांबचा, म्हणून हा प्रवास बहुधा एक रात्र मुक्कामाचा असतो.
+  driveTime: एका बाजूने साधारण 7 तास
+  tripLength: एक रात्र मुक्काम चांगला
+  roads:
+    - name: सोलापूर मार्गे, सोलापूर महामार्गाने
+      note: नेहमीचा रस्ता
+      stops: [पुणे, इंदापूर, टेंभुर्णी, सोलापूर, तुळजापूर]
+    - name: वाटेत पंढरपूरसह
+      note: दोन मंदिरे, दोन दिवस
+      stops: [पुणे, टेंभुर्णी, पंढरपूर, सोलापूर, तुळजापूर]
+  tips:
+    - title: नवरात्र हा सर्वात मोठा उत्सव आहे.
+      text: मंगळवार, शुक्रवार आणि पौर्णिमेला वर्षभर गर्दी असते.
+    - title: अनेक कुटुंबे कुलदेवीच्या दर्शनासाठी येतात.
+      text: लग्नानंतर किंवा बाळाच्या जन्मानंतर कुटुंबे देवीला ओटी घेऊन येतात. मंदिरात जास्त वेळ हवा असल्यास आम्हाला सांगा.
+    - title: मुक्कामाचे नियोजन करा.
+      text: एका बाजूने साधारण सात तास लागतात, त्यामुळे तुळजापूर किंवा सोलापुरात मुक्काम केल्यास ज्येष्ठ आणि मुलांसाठी प्रवास सुखकर होतो.
+  addons:
+    - name: पंढरपूर
+      note: वाटेत; सर्वात जास्त जोडले जाणारे ठिकाण
+    - name: अक्कलकोट
+      note: स्वामी समर्थ महाराजांचा मठ, सोलापूरच्या पुढे
+    - name: सिद्धेश्वर, सोलापूर
+      note: सोलापूर शहरातील तलावातील मंदिर
+  faqs:
+    - q: तुळजापूर एका दिवसात होईल का?
+      a: दिवस खूप लांबचा होतो. आदल्या संध्याकाळी निघणे किंवा एक रात्र मुक्काम करणे आम्ही सुचवतो.
+    - q: तुळजापूर, पंढरपूर आणि अक्कलकोट एकत्र करता येईल का?
+      a: हो, दोन ते तीन दिवसांत. तुमच्या तारखा पाठवा, आम्ही मंदिरांचा क्रम ठरवतो.
+    - q: भाडे गाडीचे आहे की प्रति व्यक्ती?
+      a: गाडीचे. सेडानमध्ये चार आणि 7-सीटरमध्ये सात प्रवासी बसू शकतात.
+  stops: []

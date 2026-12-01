@@ -1,0 +1,17 @@
+---
+// A marigold and mango-leaf toran, as hung over a temple or house door.
+interface Props { id?: string }
+const { id = 'toran' } = Astro.props;
+---
+<svg class="toran" aria-hidden="true" width="100%" height="40">
+  <defs>
+    <pattern id={id} width="96" height="40" patternUnits="userSpaceOnUse">
+      <path d="M0 5h96" stroke="#1D2320" stroke-width="2"/>
+      <circle cx="16" cy="15" r="10" fill="#F6C21A" stroke="#1D2320" stroke-width="2"/>
+      <path d="M40 5c8 9 8 20 0 31c-8-11-8-22 0-31z" fill="#0F6B47"/>
+      <circle cx="64" cy="15" r="10" fill="#E4611A" stroke="#1D2320" stroke-width="2"/>
+      <path d="M88 5c8 9 8 20 0 31c-8-11-8-22 0-31z" fill="#0F6B47"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="40" fill={`url(#${id})`}/>
+</svg>

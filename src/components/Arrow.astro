@@ -1,0 +1,5 @@
+---
+interface Props { color?: string; size?: number }
+const { color = '#F6C21A', size = 34 } = Astro.props;
+---
+<svg class="rrow__arrow" aria-hidden="true" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke={color} stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6"/></svg>

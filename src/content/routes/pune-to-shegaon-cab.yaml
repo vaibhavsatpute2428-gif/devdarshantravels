@@ -1,0 +1,39 @@
+en:
+  kind: temple
+  order: 10
+  km: 1140
+  days: 2
+  confirm: false
+  chant: जय जय रघुवीर समर्थ
+  fixedPrices: []
+  name: Shegaon
+  temple: Shri Sant Gajanan Maharaj Temple
+  title: ""
+  description: ""
+  intro: Shegaon is one of Maharashtra's major spiritual destinations, centred on the Samadhi and temple of Shri Sant Gajanan Maharaj. It is a long trip from Pune and is usually planned with an overnight stay.
+  driveTime: About 10 to 11 hours each way
+  tripLength: Two or three days recommended
+  roads:
+    - name: Via Aurangabad and Jalna
+      note: The usual road route
+      stops: [Pune, Ahilyanagar, Chhatrapati Sambhajinagar, Jalna, Shegaon]
+  tips:
+    - title: Check the darshan and prasad timings.
+      text: Temple timings and queues can change on festival days.
+    - title: Plan at least one night.
+      text: This long route is much more comfortable over two or three days.
+  addons:
+    - name: Anand Sagar
+      note: The gardens and attractions beside the temple area
+  faqs:
+    - q: How many days are needed for Shegaon?
+      a: Two days is practical, and three days gives a more relaxed halt at both ends.
+  stops: []
+hi:
+  name: शेगांव
+  temple: श्री संत गजानन महाराज मंदिर
+  intro: शेगांव श्री संत गजानन महाराज के समाधि और मंदिर के लिए महाराष्ट्र के प्रमुख आध्यात्मिक स्थानों में से एक है। पुणे से यह लंबी यात्रा है, इसलिए आमतौर पर एक रात का ठहराव रखा जाता है।
+mr:
+  name: शेगाव
+  temple: श्री संत गजानन महाराज मंदिर
+  intro: शेगाव हे श्री संत गजानन महाराजांच्या समाधिस्थळ आणि मंदिरासाठी महाराष्ट्रातील प्रमुख आध्यात्मिक स्थळांपैकी एक आहे. पुण्याहून हा प्रवास लांब आहे, त्यामुळे सहसा एक रात्र मुक्काम करावा लागतो.

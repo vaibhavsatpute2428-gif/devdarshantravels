@@ -1,0 +1,41 @@
+en:
+  kind: temple
+  order: 9
+  km: 440
+  days: 1
+  confirm: false
+  chant: ॐ नमः शिवाय
+  fixedPrices: []
+  name: Nashik
+  temple: Trimbakeshwar and Panchavati
+  title: ""
+  description: ""
+  intro: Nashik combines temples, ghats and wine country. It is also the base for Trimbakeshwar and can be planned as a same-day darshan or an overnight temple trip.
+  driveTime: About 5 hours each way
+  tripLength: Day trip or overnight
+  roads:
+    - name: Via the Nashik highway
+      note: The usual road from Pune
+      stops: [Pune, Chakan, Narayangaon, Sangamner, Sinnar, Nashik]
+  tips:
+    - title: Plan Kumbh Mela and festival dates carefully.
+      text: Nashik is much busier around major religious festivals.
+    - title: Add Panchavati and Ramkund.
+      text: These places need around two to three hours together.
+  addons:
+    - name: Trimbakeshwar
+      note: One of the twelve Jyotirlingas
+    - name: Sula vineyards
+      note: Add time for a vineyard visit
+  faqs:
+    - q: Can Nashik and Trimbakeshwar be covered together?
+      a: Yes. It is easiest as an early-morning start with an overnight return or a night in Nashik.
+  stops: []
+hi:
+  name: नासिक
+  temple: त्र्यंबकेश्वर और पंचवटी
+  intro: नासिक में मंदिर, घाट और वाइन देश एक साथ मिलते हैं। यह त्र्यंबकेश्वर जाने का प्रमुख केंद्र भी है और इसे उसी दिन दर्शन या एक रात रुककर की यात्रा के रूप में बना सकते हैं।
+mr:
+  name: नाशिक
+  temple: त्र्यंबकेश्वर आणि पंचवटी
+  intro: नाशिकमध्ये मंदिरे, घाट आणि द्राक्षमळे यांचा संगम दिसतो. हे त्र्यंबकेश्वरला जाण्यासाठीही महत्त्वाचे केंद्र असून याच दिवसातील दर्शन किंवा एक रात्र मुक्काम अशा दोन्ही प्रकारे नियोजन करता येते.

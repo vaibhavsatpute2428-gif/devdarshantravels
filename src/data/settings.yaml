@@ -1,0 +1,31 @@
+# Business details shown across the site. Leave a line blank ("") to hide it.
+businessName: Dev Darshan Travels
+phone: "+91 93099 74672"
+whatsapp: "919309974672"
+email: ""
+address: ""
+hours: ""
+startYear: ""
+ownerName: ""
+instagram: https://www.instagram.com/devdarshan.vip/
+facebook: ""
+youtube: ""
+googleProfileUrl: ""
+googleReviewUrl: ""
+serviceArea:
+  en: Pune and Pimpri-Chinchwad
+  hi: पुणे और पिंपरी-चिंचवड
+  mr: पुणे आणि पिंपरी-चिंचवड
+tagline:
+  en: Your sarathi for the yatra
+  hi: आपकी यात्रा के सारथी
+  mr: तुमच्या यात्रेचे सारथी
+announcement:
+  enabled: false
+  text:
+    en: ""
+    hi: ""
+    mr: ""
+  link: ""
+googleSiteVerification: ""
+cloudflareAnalyticsToken: ""

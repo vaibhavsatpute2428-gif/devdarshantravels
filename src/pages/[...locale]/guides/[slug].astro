@@ -1,0 +1,41 @@
+---
+import Layout from '../../../components/Layout.astro';
+import Toran from '../../../components/Toran.astro';
+import { getGuides } from '../../../lib/guides';
+import { articleLd, breadcrumbLd } from '../../../lib/seo';
+import { DEFAULT_LOCALE, t, url, type Locale } from '../../../lib/i18n';
+
+// A guide is built only in the language it was written in.
+export function getStaticPaths() {
+  return getGuides().map((g) => ({ params: { locale: g.lang === DEFAULT_LOCALE ? undefined : g.lang, slug: g.slug }, props: { locale: g.lang, slug: g.slug } }));
+}
+const { locale, slug } = Astro.props as { locale: Locale; slug: string };
+const guide = getGuides(locale).find((g) => g.slug === slug)!;
+const { Content } = guide;
+const site = Astro.site!.href;
+const pageUrl = new URL(url(locale, `/guides/${slug}/`), site).href;
+const jsonLd = [
+  articleLd({ siteUrl: site, pageUrl, title: guide.title, description: guide.description, date: guide.date, lang: locale }),
+  breadcrumbLd([
+    { name: t(locale, 'route.home'), url: new URL(url(locale, '/'), site).href },
+    { name: t(locale, 'nav.guides'), url: new URL(url(locale, '/guides/'), site).href },
+    { name: guide.title, url: pageUrl },
+  ]),
+];
+---
+<Layout locale={locale} title={`${guide.title} | Dev Darshan Travels`} description={guide.description} path={`/guides/${slug}/`}
+  alternates={[locale]} fallbackPath="/guides/" jsonLd={jsonLd} ogType="article">
+  <section class="rhero">
+    <Toran />
+    <div class="wrap wrap--narrow" style="padding-bottom:clamp(32px,5vw,56px)">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href={url(locale, '/')}>{t(locale, 'route.home')}</a> / <a href={url(locale, '/guides/')}>{t(locale, 'nav.guides')}</a></nav>
+      {guide.season && <p class="eyebrow">{guide.season}</p>}
+      <h1 style="font-size:clamp(36px,5vw,64px)">{guide.title}</h1>
+      {guide.description && <p class="lede" style="margin-top:20px;max-width:none">{guide.description}</p>}
+    </div>
+  </section>
+  <article class="section wrap wrap--narrow prose">
+    <Content />
+    <p><a class="text-link" href={url(locale, '/routes/')}>{t(locale, 'routes.all')} →</a></p>
+  </article>
+</Layout>

@@ -1,0 +1,32 @@
+---
+import Layout from '../../components/Layout.astro';
+import Toran from '../../components/Toran.astro';
+import { getSettings } from '../../lib/data';
+import { localeParams, pick, t, url, type Locale } from '../../lib/i18n';
+
+export function getStaticPaths() { return localeParams(); }
+const { locale } = Astro.props as { locale: Locale };
+const settings = getSettings();
+---
+<Layout locale={locale} title={t(locale, 'about.title')} description={t(locale, 'about.description')} path="/about/">
+  <section class="rhero">
+    <Toran />
+    <div class="wrap wrap--narrow" style="padding-block:clamp(32px,5vw,56px)">
+      <p class="brandline" lang={locale === 'en' ? 'mr' : locale}>॥ {locale === 'en' ? settings.tagline.mr : pick(settings.tagline, locale)} ॥</p>
+      <h1>{t(locale, 'about.h1')}</h1>
+    </div>
+  </section>
+  <section class="section wrap wrap--narrow prose">
+    <p>{t(locale, 'about.p1')}</p>
+    <p>{t(locale, 'about.p2')}</p>
+    <p>{t(locale, 'about.p3')}</p>
+    {settings.startYear && <p><strong>{t(locale, 'about.since', { year: settings.startYear })}</strong></p>}
+    <h2>{t(locale, 'about.howH2')}</h2>
+    <ul>
+      <li>{t(locale, 'about.how1')}</li>
+      <li>{t(locale, 'about.how2')}</li>
+      <li>{t(locale, 'about.how3')}</li>
+    </ul>
+    <p><a class="text-link" href={url(locale, '/routes/')}>{t(locale, 'routes.all')} →</a></p>
+  </section>
+</Layout>

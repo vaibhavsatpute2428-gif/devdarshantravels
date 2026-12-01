@@ -1,0 +1,49 @@
+# Rates and charges. Every fare on the site is worked out from this file.
+# fare = billable km x rate per km + included charges
+minKmPerDay: 0
+vehicles:
+  - id: sedan
+    name:
+      en: Sedan
+      hi: सेडान
+      mr: सेडान
+    note:
+      en: ""
+      hi: ""
+      mr: ""
+    seats: 4
+    ratePerKm: 13
+    active: true
+  - id: seven
+    name:
+      en: 7-seater
+      hi: 7-सीटर
+      mr: 7-सीटर
+    note:
+      en: ""
+      hi: ""
+      mr: ""
+    seats: 7
+    ratePerKm: 20
+    active: true
+charges:
+  - id: driver
+    name:
+      en: Driver allowance
+      hi: ड्राइवर भत्ता
+      mr: चालक भत्ता
+    amount: 1000
+    basis: per_trip
+    appliesTo: []
+    show: included
+    active: true
+  - id: tolls
+    name:
+      en: Tolls and parking
+      hi: टोल और पार्किंग
+      mr: टोल आणि पार्किंग
+    amount: 0
+    basis: per_trip
+    appliesTo: []
+    show: actuals
+    active: true

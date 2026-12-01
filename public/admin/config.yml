@@ -1,0 +1,284 @@
+# Admin page settings (Sveltia CMS). Open https://devdarshan.vip/admin/ to use it.
+#
+backend:
+  name: github
+  repo: vaibhavsatpute2428-gif/devdarshantravels
+  branch: main
+  commit_messages:
+    create: "Admin: add {{collection}} “{{slug}}”"
+    update: "Admin: update {{collection}} “{{slug}}”"
+    delete: "Admin: delete {{collection}} “{{slug}}”"
+    uploadMedia: "Admin: upload “{{path}}”"
+    deleteMedia: "Admin: delete “{{path}}”"
+
+site_url: https://devdarshan.vip
+display_url: https://devdarshan.vip
+media_folder: /public/uploads
+public_folder: /uploads
+
+i18n:
+  structure: single_file
+  locales: [en, hi, mr]
+  default_locale: en
+
+collections:
+  # ---------------------------------------------------------------------------
+  - name: business
+    label: "1. Business and fares"
+    description: Contact details, rates, charges, common questions and reviews.
+    files:
+      - name: settings
+        label: Business details
+        file: src/data/settings.yaml
+        format: yaml
+        fields:
+          - { name: businessName, label: Business name, widget: string }
+          - { name: phone, label: Phone number as shown, widget: string, hint: "For example +91 93099 74672" }
+          - { name: whatsapp, label: WhatsApp number, widget: string, hint: "Digits only with country code, no + or spaces. For example 919309974672" }
+          - { name: email, label: Email, widget: string, required: false }
+          - { name: address, label: Office address, widget: string, required: false, hint: Leave empty to hide }
+          - { name: hours, label: Working hours, widget: string, required: false, hint: "For example: Open 24 hours" }
+          - { name: startYear, label: Year the business started, widget: string, required: false }
+          - { name: ownerName, label: Owner name, widget: string, required: false }
+          - { name: instagram, label: Instagram link, widget: string, required: false }
+          - { name: facebook, label: Facebook link, widget: string, required: false }
+          - { name: youtube, label: YouTube link, widget: string, required: false }
+          - { name: googleProfileUrl, label: Google Business Profile link, widget: string, required: false }
+          - { name: googleReviewUrl, label: Link for customers to write a Google review, widget: string, required: false }
+          - name: serviceArea
+            label: Pickup area
+            widget: object
+            fields: &three_languages
+              - { name: en, label: English, widget: string, required: false }
+              - { name: hi, label: Hindi, widget: string, required: false }
+              - { name: mr, label: Marathi, widget: string, required: false }
+          - { name: tagline, label: Brand line, widget: object, fields: *three_languages }
+          - name: announcement
+            label: Announcement bar
+            widget: object
+            hint: A strip across the top of every page, for an offer or a festival notice.
+            fields:
+              - { name: enabled, label: Show the bar, widget: boolean, default: false }
+              - { name: text, label: Text, widget: object, fields: *three_languages }
+              - { name: link, label: Link (optional), widget: string, required: false }
+          - { name: googleSiteVerification, label: Google Search Console verification code, widget: string, required: false }
+          - { name: cloudflareAnalyticsToken, label: Cloudflare Web Analytics token, widget: string, required: false }
+
+      - name: fares
+        label: Rates and charges
+        file: src/data/fares.yaml
+        format: yaml
+        fields:
+          - name: minKmPerDay
+            label: Minimum km billed per day
+            widget: number
+            value_type: int
+            min: 0
+            default: 0
+            hint: "0 switches this off. With 300, a 200 km trip is billed as 300 km."
+          - name: vehicles
+            label: Cars
+            label_singular: Car
+            widget: list
+            summary: "{{fields.name.en}} — ₹{{fields.ratePerKm}} per km"
+            fields:
+              - { name: id, label: Short code, widget: string, hint: "Lowercase, no spaces, for example sedan. Do not change it once used." }
+              - { name: name, label: Name, widget: object, fields: *three_languages }
+              - { name: note, label: "Note, for example the car models", widget: object, required: false, fields: *three_languages }
+              - { name: seats, label: Passengers, widget: number, value_type: int, min: 1 }
+              - { name: ratePerKm, label: Rate per km (₹), widget: number, value_type: float, min: 0 }
+              - { name: active, label: Offered now, widget: boolean, default: true }
+          - name: charges
+            label: Charges added to the distance
+            label_singular: Charge
+            widget: list
+            summary: "{{fields.name.en}} — {{fields.amount}} {{fields.basis}} ({{fields.show}})"
+            fields:
+              - { name: id, label: Short code, widget: string, hint: "Lowercase, no spaces, for example driver" }
+              - { name: name, label: Name, widget: object, fields: *three_languages }
+              - { name: amount, label: Amount, widget: number, value_type: float, min: 0, hint: "Rupees, or a percentage if you choose 'percent' below. Use 0 for charges paid at actuals." }
+              - name: basis
+                label: Charged
+                widget: select
+                default: per_trip
+                options:
+                  - { label: Once per trip, value: per_trip }
+                  - { label: Per day, value: per_day }
+                  - { label: Per km, value: per_km }
+                  - { label: Percent of the distance charge, value: percent }
+              - name: show
+                label: How it is shown
+                widget: select
+                default: included
+                options:
+                  - { label: Added into the fare, value: included }
+                  - { label: "Listed as 'paid at actuals' (no amount)", value: actuals }
+              - name: appliesTo
+                label: Only for these cars
+                widget: list
+                required: false
+                hint: "Leave empty for all cars. Otherwise type each car's short code and press Enter."
+              - { name: active, label: In use, widget: boolean, default: true }
+
+      - name: faqs
+        label: Common questions (home page)
+        file: src/data/faqs.yaml
+        format: yaml
+        fields:
+          - name: items
+            label: Questions
+            label_singular: Question
+            widget: list
+            summary: "{{fields.en.q}}"
+            hint: Do not type fares here. Fare answers on the site are worked out from your rates.
+            fields:
+              - { name: en, label: English, widget: object, fields: [{ name: q, label: Question, widget: string }, { name: a, label: Answer, widget: text }] }
+              - { name: hi, label: Hindi, widget: object, required: false, fields: [{ name: q, label: Question, widget: string, required: false }, { name: a, label: Answer, widget: text, required: false }] }
+              - { name: mr, label: Marathi, widget: object, required: false, fields: [{ name: q, label: Question, widget: string, required: false }, { name: a, label: Answer, widget: text, required: false }] }
+
+      - name: reviews
+        label: Customer reviews
+        file: src/data/reviews.yaml
+        format: yaml
+        fields:
+          - name: items
+            label: Reviews
+            label_singular: Review
+            widget: list
+            summary: "{{fields.name}} — {{fields.trip}}"
+            hint: Real reviews only, with the customer's permission. The reviews section appears once there is at least one.
+            fields:
+              - { name: name, label: Customer's first name, widget: string }
+              - { name: trip, label: "Trip, for example Pune to Shirdi", widget: string, required: false }
+              - { name: text, label: What they said, widget: text }
+              - { name: date, label: Date, widget: datetime, time_format: false, required: false }
+
+  # ---------------------------------------------------------------------------
+  - name: routes
+    label: "2. Routes and yatra packages"
+    label_singular: Route
+    description: One entry per route. Each becomes a page in English, Hindi and Marathi.
+    folder: src/content/routes
+    extension: yaml
+    format: yaml
+    create: true
+    delete: true
+    i18n: true
+    slug: "{{fields.pageAddress}}"
+    identifier_field: name
+    summary: "{{name}} — {{km}} km"
+    sortable_fields: [order, name, km]
+    fields:
+      - name: pageAddress
+        label: Page address
+        widget: string
+        pattern: ["^[a-z0-9]+(-[a-z0-9]+)*$", "Lowercase letters, numbers and hyphens only"]
+        hint: "Set once when you create the route, for example pune-to-akkalkot-cab. This is what people search for, so keep the 'pune-to-…-cab' form."
+      - name: kind
+        label: Type
+        widget: select
+        default: temple
+        options:
+          - { label: Temple route, value: temple }
+          - { label: "Yatra package (several temples)", value: package }
+          - { label: City to city, value: intercity }
+      - { name: order, label: Position in lists, widget: number, value_type: int, default: 50, hint: Smaller numbers come first }
+      - { name: km, label: Round-trip distance in km, widget: number, value_type: int, required: false, hint: "Leave empty for a package priced on WhatsApp." }
+      - { name: days, label: Usual number of days, widget: number, value_type: int, default: 1, min: 1 }
+      - { name: confirm, label: Owner still needs to confirm the distance, widget: boolean, default: false, hint: A reminder for you only. Visitors do not see it. }
+      - { name: chant, label: Greeting of the deity, widget: string, required: false, hint: "Shown in Devanagari on every language, for example ॐ साई राम" }
+      - name: fixedPrices
+        label: Fixed prices (optional)
+        label_singular: Fixed price
+        widget: list
+        required: false
+        hint: "Use only if you quote a set price for this route. It replaces the calculation for that car."
+        fields:
+          - { name: vehicle, label: Car short code, widget: string }
+          - { name: price, label: Price (₹), widget: number, value_type: int, min: 0 }
+      - { name: name, label: Destination name, widget: string, i18n: true }
+      - { name: temple, label: Temple or place, widget: string, i18n: true, required: false }
+      - { name: intro, label: Introduction, widget: text, i18n: true, hint: Two sentences that are true only of this route. }
+      - { name: driveTime, label: Drive time, widget: string, i18n: true, required: false }
+      - { name: tripLength, label: Trip length, widget: string, i18n: true, required: false }
+      - name: stops
+        label: "Temples in order (packages only)"
+        widget: list
+        i18n: true
+        required: false
+      - name: roads
+        label: Roads
+        label_singular: Road
+        widget: list
+        i18n: true
+        required: false
+        summary: "{{fields.name}}"
+        fields:
+          - { name: name, label: Road name, widget: string }
+          - { name: note, label: Short note, widget: string, required: false }
+          - { name: stops, label: "Towns on the way, from Pune to the destination", widget: list }
+      - name: tips
+        label: Planning tips
+        label_singular: Tip
+        widget: list
+        i18n: true
+        required: false
+        summary: "{{fields.title}}"
+        fields:
+          - { name: title, label: Tip in a few words, widget: string }
+          - { name: text, label: Detail, widget: text }
+      - name: addons
+        label: Places to add to the trip
+        label_singular: Place
+        widget: list
+        i18n: true
+        required: false
+        summary: "{{fields.name}}"
+        fields:
+          - { name: name, label: Place, widget: string }
+          - { name: note, label: Short note, widget: string, required: false }
+      - name: faqs
+        label: Questions about this route
+        label_singular: Question
+        widget: list
+        i18n: true
+        required: false
+        summary: "{{fields.q}}"
+        hint: Do not type fares here. The cost question is added automatically from your rates.
+        fields:
+          - { name: q, label: Question, widget: string }
+          - { name: a, label: Answer, widget: text }
+      - { name: title, label: Search title (optional), widget: string, i18n: true, required: false, hint: Leave empty and the site writes one with the current fares. }
+      - { name: description, label: Search description (optional), widget: text, i18n: true, required: false, hint: Leave empty and the site writes one with the current fares. }
+
+  # ---------------------------------------------------------------------------
+  - name: guides
+    label: "3. Guides (blog)"
+    label_singular: Guide
+    description: Posts for the yatra seasons. Entries marked Draft are your content calendar and are not on the website.
+    folder: src/content/guides
+    extension: md
+    format: yaml-frontmatter
+    create: true
+    delete: true
+    slug: "{{slug}}"
+    summary: "{{title}} — {{date}}"
+    sortable_fields: [date, title]
+    view_filters:
+      - { label: Drafts, field: draft, pattern: true }
+      - { label: Published, field: draft, pattern: false }
+    fields:
+      - { name: title, label: Title, widget: string, hint: "Say what the reader gets, and name the place: 'Pandharpur during the wari: planning the drive from Pune'." }
+      - { name: description, label: Search description, widget: text, required: false, hint: "One or two sentences, about 150 characters. Shown under the title in Google." }
+      - name: lang
+        label: Language of this post
+        widget: select
+        default: en
+        options:
+          - { label: English, value: en }
+          - { label: Hindi, value: hi }
+          - { label: Marathi, value: mr }
+      - { name: season, label: Season label, widget: string, required: false, hint: "For example: Shravan · Jul–Aug" }
+      - { name: date, label: Date, widget: datetime, time_format: false, format: YYYY-MM-DD }
+      - { name: draft, label: Draft (not on the website), widget: boolean, default: true }
+      - { name: body, label: Text, widget: markdown, hint: "Checklist before publishing: a detail from a real trip; the route page linked; no fares typed by hand; description filled in." }

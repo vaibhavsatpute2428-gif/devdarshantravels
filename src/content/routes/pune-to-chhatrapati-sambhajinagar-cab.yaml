@@ -1,0 +1,40 @@
+en:
+  kind: intercity
+  order: 11
+  km: 460
+  days: 1
+  confirm: false
+  fixedPrices: []
+  name: Chhatrapati Sambhajinagar
+  temple: Ajanta, Ellora and Daulatabad
+  title: ""
+  description: ""
+  intro: Chhatrapati Sambhajinagar is the gateway to Ellora and Daulatabad and makes an excellent heritage trip from Pune. It is best planned for two or more days so that the caves and forts are not rushed.
+  driveTime: About 5 to 6 hours each way
+  tripLength: Two or three days
+  roads:
+    - name: Via Ahilyanagar
+      note: The usual highway route
+      stops: [Pune, Ranjangaon, Ahilyanagar, Chhatrapati Sambhajinagar]
+  tips:
+    - title: Ellora is closed on Tuesdays.
+      text: Ajanta and Ellora have separate weekly closing days, so check before leaving.
+    - title: Stay overnight.
+      text: Two nights gives enough time for Ellora, Ajanta and Daulatabad Fort.
+  addons:
+    - name: Ellora Caves
+      note: UNESCO World Heritage Site near Verul
+    - name: Ajanta Caves
+      note: Around 100 km from the city
+  faqs:
+    - q: Can Ellora and Ajanta both be covered in one trip?
+      a: Yes, but allow at least three days from Pune.
+  stops: []
+hi:
+  name: छत्रपति संभाजीनगर
+  temple: अजंता, एलोरा और दौलताबाद
+  intro: छत्रपति संभाजीनगर एलोरा और दौलताबाद जाने का प्रमुख केंद्र है और पुणे से एक शानदार विरासत यात्रा बनाता है। गुफाओं और किलों को न दौड़ते हुए देखने के लिए कम से कम दो दिन का ठहराव रखें।
+mr:
+  name: छत्रपती संभाजीनगर
+  temple: अजिंठा, वेरूळ आणि दौलताबाद
+  intro: छत्रपती संभाजीनगर हे अजिंठा आणि वेरूळ तसेच दौलताबादला जाण्यासाठी प्रवेशद्वार असून पुण्याहून उत्कृष्ट वारसा प्रवास ठरतो. लेणी आणि किल्ले घाईघाईने न पाहता येण्यासाठी दोन किंवा अधिक दिवस नियोजन करा.

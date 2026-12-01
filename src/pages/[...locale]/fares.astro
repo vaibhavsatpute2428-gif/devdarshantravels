@@ -1,0 +1,85 @@
+---
+import Layout from '../../components/Layout.astro';
+import Toran from '../../components/Toran.astro';
+import VehicleArt from '../../components/VehicleArt.astro';
+import FareTable from '../../components/FareTable.astro';
+import { getFares, getRoutes } from '../../lib/data';
+import { breadcrumbLd } from '../../lib/seo';
+import { activeVehicles, formatInr } from '../../lib/view';
+import { localeParams, pick, t, url, type Locale } from '../../lib/i18n';
+
+export function getStaticPaths() { return localeParams(); }
+const { locale } = Astro.props as { locale: Locale };
+const fares = getFares();
+const vehicles = activeVehicles(fares);
+const example = getRoutes(locale).find((r) => r.kind !== 'package' && r.km);
+const active = fares.charges.filter((c) => c.active);
+const included = active.filter((c) => c.show === 'included' && c.amount > 0);
+const actuals = active.filter((c) => c.show === 'actuals');
+const amountText = (c: (typeof active)[number]) =>
+  c.basis === 'percent' ? `${c.amount}${t(locale, 'fares.basis.percent')}` : `${formatInr(c.amount)} ${t(locale, `fares.basis.${c.basis}`)}`;
+const appliesText = (c: (typeof active)[number]) =>
+  c.appliesTo === 'all' ? '' : ` (${c.appliesTo.map((id) => pick(vehicles.find((v) => v.id === id)?.name, locale) ?? id).join(', ')})`;
+const site = Astro.site!.href;
+const crumbs = breadcrumbLd([
+  { name: t(locale, 'route.home'), url: new URL(url(locale, '/'), site).href },
+  { name: t(locale, 'nav.fares'), url: new URL(url(locale, '/fares/'), site).href },
+]);
+---
+<Layout locale={locale} title={t(locale, 'fares.title')} description={t(locale, 'fares.description')} path="/fares/" jsonLd={[crumbs]}>
+  <section class="rhero">
+    <Toran />
+    <div class="wrap" style="padding-block:clamp(32px,5vw,56px)">
+      <h1>{t(locale, 'fares.h2')}</h1>
+      <p class="lede" style="margin-top:20px;max-width:680px">{t(locale, 'fares.sub')}</p>
+    </div>
+  </section>
+
+  <section class="section wrap">
+    <div class="cards">
+      {vehicles.map((v) => (
+        <div class="card car-card">
+          <VehicleArt seats={v.seats} />
+          <h2 style="font-size:30px;margin-top:12px">{pick(v.name, locale)}</h2>
+          <p class="muted">{t(locale, 'fare.passengers', { n: v.seats })}{pick(v.note, locale) && ` · ${pick(v.note, locale)}`}</p>
+          <span class="num">{formatInr(v.ratePerKm)}<small> {t(locale, 'fare.perKm')}</small></span>
+        </div>
+      ))}
+    </div>
+    {fares.minKmPerDay > 0 && <p class="note">{t(locale, 'fare.minKm', { km: fares.minKmPerDay })}</p>}
+  </section>
+
+  {active.length > 0 && (
+    <section class="section wrap">
+      <h2>{t(locale, 'fares.chargesH2')}</h2>
+      <div class="cards" style="margin-top:28px;gap:32px 64px">
+        {included.length > 0 && (
+          <div>
+            <h3>{t(locale, 'fares.included')}</h3>
+            <ul class="rules" style="margin-top:16px">
+              {included.map((c) => <li><strong>{pick(c.name, locale)}</strong> · {amountText(c)}{appliesText(c)}</li>)}
+            </ul>
+          </div>
+        )}
+        {actuals.length > 0 && (
+          <div>
+            <h3>{t(locale, 'fares.atActuals')}</h3>
+            <ul class="rules" style="margin-top:16px">
+              {actuals.map((c) => <li><strong>{pick(c.name, locale)}</strong>{appliesText(c)}</li>)}
+            </ul>
+          </div>
+        )}
+      </div>
+    </section>
+  )}
+
+  {example && (
+    <section class="section wrap">
+      <p class="eyebrow" style="margin-bottom:6px">{t(locale, 'fares.example')}</p>
+      <h2>{t(locale, 'route.fareH2', { name: example.name })}</h2>
+      <div style="margin-top:28px"><FareTable locale={locale} route={example} fares={fares} /></div>
+      <p class="soft" style="margin-top:16px">{t(locale, 'fares.finalNote')}</p>
+      <p style="margin-top:20px"><a class="text-link" href={url(locale, '/routes/')}>{t(locale, 'routes.all')} →</a></p>
+    </section>
+  )}
+</Layout>

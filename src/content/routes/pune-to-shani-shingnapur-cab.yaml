@@ -1,0 +1,119 @@
+en:
+  pageAddress: pune-to-shani-shingnapur-cab
+  kind: temple
+  order: 2
+  km: 332
+  days: 1
+  confirm: false
+  chant: जय शनिदेव
+  fixedPrices: []
+  name: Shani Shingnapur
+  temple: Shani Dev open-air shrine
+  title: ""
+  description: ""
+  intro: The shrine of Shani Dev stands under the open sky, in a village long known for homes built without doors. From Pune it is a comfortable day trip, and many families pair it with Shirdi.
+  driveTime: About 4 hours each way
+  tripLength: Same day
+  roads:
+    - name: Via Ahilyanagar, on the Nagar road
+      note: The direct road
+      stops: [Pune, Ranjangaon, Shirur, Ahilyanagar, Ghodegaon, Shani Shingnapur]
+    - name: With Shirdi, as a loop
+      note: Return by the Nagar road
+      stops: [Pune, Sangamner, Shirdi, Rahuri, Shani Shingnapur]
+  tips:
+    - title: Saturdays are the busiest.
+      text: Shani Amavasya, a new-moon day that falls on a Saturday, draws the largest crowds of the year.
+    - title: The shrine is an open platform.
+      text: There is no roof over the deity, so carry water and a cap in summer and an umbrella in the monsoon.
+    - title: Check the trust's rules before you go.
+      text: Rules on offering oil and on stepping onto the platform are set by the temple trust and have changed over the years.
+  addons:
+    - name: Shirdi
+      note: About 70 km away; the most common pairing
+    - name: Ranjangaon Ganpati
+      note: On the Nagar road, on the way out or back
+    - name: Grishneshwar and Ellora
+      note: Further north; plan an overnight stay
+  faqs:
+    - q: Can we do Shani Shingnapur and Shirdi in one day?
+      a: Yes, with an early start. It is a long day, so some families stay a night in Shirdi instead.
+    - q: How long does darshan take?
+      a: On an ordinary weekday it is usually quick. On Saturdays and on Shani Amavasya allow a few hours for the queue.
+    - q: Is the 7-seater worth it for this trip?
+      a: For five or more people, yes. For four or fewer the sedan is the cheaper choice.
+  stops: []
+hi:
+  name: शनि शिंगणापुर
+  temple: शनिदेव का खुला मंदिर
+  title: ""
+  description: ""
+  intro: शनिदेव का यह स्थान खुले आसमान के नीचे है, उस गाँव में जो बिना दरवाज़ों के घरों के लिए जाना जाता है। पुणे से यह एक दिन की आरामदायक यात्रा है, और कई परिवार इसे शिर्डी के साथ जोड़ते हैं।
+  driveTime: एक तरफ़ लगभग 4 घंटे
+  tripLength: उसी दिन वापसी
+  roads:
+    - name: अहिल्यानगर होकर, नगर रोड से
+      note: सीधा रास्ता
+      stops: [पुणे, रांजणगांव, शिरूर, अहिल्यानगर, घोडेगांव, शनि शिंगणापुर]
+    - name: शिर्डी के साथ, घूमकर
+      note: वापसी नगर रोड से
+      stops: [पुणे, संगमनेर, शिर्डी, राहुरी, शनि शिंगणापुर]
+  tips:
+    - title: शनिवार को सबसे ज़्यादा भीड़ रहती है।
+      text: शनि अमावस्या, यानी शनिवार को पड़ने वाली अमावस्या, पर साल की सबसे बड़ी भीड़ होती है।
+    - title: मंदिर एक खुला चबूतरा है।
+      text: देवता के ऊपर छत नहीं है, इसलिए गर्मी में पानी और टोपी, और बरसात में छाता साथ रखें।
+    - title: जाने से पहले ट्रस्ट के नियम देख लें।
+      text: तेल चढ़ाने और चबूतरे पर जाने के नियम मंदिर ट्रस्ट तय करता है और ये समय-समय पर बदले हैं।
+  addons:
+    - name: शिर्डी
+      note: लगभग 70 किमी दूर; सबसे आम जोड़
+    - name: रांजणगांव गणपति
+      note: नगर रोड पर, जाते या लौटते समय
+    - name: घृष्णेश्वर और एलोरा
+      note: और उत्तर में; एक रात रुकने की योजना बनाएँ
+  faqs:
+    - q: क्या शनि शिंगणापुर और शिर्डी एक दिन में हो सकते हैं?
+      a: हाँ, सुबह जल्दी निकलने पर। दिन लंबा होता है, इसलिए कुछ परिवार शिर्डी में एक रात रुकते हैं।
+    - q: दर्शन में कितना समय लगता है?
+      a: आम दिनों में दर्शन जल्दी हो जाते हैं। शनिवार और शनि अमावस्या पर कतार के लिए कुछ घंटे रखें।
+    - q: क्या इस यात्रा के लिए 7-सीटर लेना ठीक है?
+      a: पाँच या ज़्यादा लोग हों तो हाँ। चार या कम के लिए सेडान सस्ती पड़ती है।
+  stops: []
+mr:
+  name: शनि शिंगणापूर
+  temple: शनिदेवाचे उघड्यावरील देवस्थान
+  title: ""
+  description: ""
+  intro: शनिदेवाचे हे स्थान उघड्या आकाशाखाली आहे, दारे नसलेल्या घरांसाठी ओळखल्या जाणाऱ्या गावात. पुण्याहून हा एका दिवसाचा सोयीचा प्रवास आहे आणि अनेक कुटुंबे तो शिर्डीसोबत जोडतात.
+  driveTime: एका बाजूने साधारण 4 तास
+  tripLength: त्याच दिवशी परत
+  roads:
+    - name: अहिल्यानगर मार्गे, नगर रस्त्याने
+      note: थेट रस्ता
+      stops: [पुणे, रांजणगाव, शिरूर, अहिल्यानगर, घोडेगाव, शनि शिंगणापूर]
+    - name: शिर्डीसह, वळसा घेऊन
+      note: परतीला नगर रस्ता
+      stops: [पुणे, संगमनेर, शिर्डी, राहुरी, शनि शिंगणापूर]
+  tips:
+    - title: शनिवारी सर्वाधिक गर्दी असते.
+      text: शनि अमावस्येला, म्हणजे शनिवारी येणाऱ्या अमावस्येला, वर्षातील सर्वात मोठी गर्दी होते.
+    - title: देवस्थान म्हणजे उघडा चौथरा आहे.
+      text: देवावर छत नाही, त्यामुळे उन्हाळ्यात पाणी आणि टोपी, पावसाळ्यात छत्री सोबत ठेवा.
+    - title: जाण्यापूर्वी ट्रस्टचे नियम पाहा.
+      text: तेल अर्पण करणे आणि चौथऱ्यावर जाणे याबाबतचे नियम देवस्थान ट्रस्ट ठरवते आणि ते वेळोवेळी बदलले आहेत.
+  addons:
+    - name: शिर्डी
+      note: साधारण 70 किमी अंतरावर; सर्वात जास्त जोडले जाणारे ठिकाण
+    - name: रांजणगाव गणपती
+      note: नगर रस्त्यावर, जाताना किंवा येताना
+    - name: घृष्णेश्वर आणि वेरूळ
+      note: आणखी उत्तरेला; एक रात्र मुक्कामाचे नियोजन करा
+  faqs:
+    - q: शनि शिंगणापूर आणि शिर्डी एका दिवसात होईल का?
+      a: हो, पहाटे निघाल्यास. दिवस लांबचा होतो, म्हणून काही कुटुंबे शिर्डीत एक रात्र मुक्काम करतात.
+    - q: दर्शनाला किती वेळ लागतो?
+      a: साध्या दिवशी दर्शन लवकर होते. शनिवारी आणि शनि अमावस्येला रांगेसाठी काही तास धरा.
+    - q: या प्रवासासाठी 7-सीटर घ्यावी का?
+      a: पाच किंवा जास्त जण असतील तर हो. चार किंवा कमी जणांसाठी सेडान स्वस्त पडते.
+  stops: []

@@ -1,0 +1,119 @@
+en:
+  pageAddress: pune-to-kolhapur-cab
+  kind: temple
+  order: 5
+  km: 460
+  days: 1
+  confirm: false
+  chant: अंबाबाईच्या नावानं उदो उदो
+  fixedPrices: []
+  name: Kolhapur
+  temple: Mahalaxmi (Ambabai) Mandir
+  title: ""
+  description: ""
+  intro: The Mahalaxmi temple of Kolhapur, known to devotees as Ambabai, is counted among the Shakti Peethas. The road from Pune is highway all the way, which makes this an easy long trip.
+  driveTime: About 5 hours each way
+  tripLength: Same day or overnight
+  roads:
+    - name: Via Satara and Karad, on the Bengaluru highway
+      note: Highway all the way
+      stops: [Pune, Khed Shivapur, Satara, Karad, Kolhapur]
+    - name: With Jyotiba, by the hill road
+      note: Adds the Jyotiba temple
+      stops: [Pune, Satara, Karad, Wadi Ratnagiri, Kolhapur]
+  tips:
+    - title: Navratri is the main festival.
+      text: Fridays and Tuesdays are busy through the year.
+    - title: Kirnotsav happens twice a year.
+      text: On a few days around the end of January and in November, the rays of the setting sun reach the deity. The temple announces the dates.
+    - title: The old city is tight for cars.
+      text: Your driver drops you as near the temple as traffic rules allow that day. Expect a short walk.
+  addons:
+    - name: Jyotiba, Wadi Ratnagiri
+      note: The hill temple north-west of the city
+    - name: Narsobawadi
+      note: Shri Dattatreya's seat, where the Krishna meets the Panchganga
+    - name: Panhala
+      note: The hill fort, for an extra half day
+  faqs:
+    - q: Can we go and return the same day?
+      a: Yes. It is highway all the way, so an early start gets you home the same night.
+    - q: Can we add Jyotiba and Narsobawadi?
+      a: Yes. With both, plan a night in Kolhapur.
+    - q: Can we combine Kolhapur with Pandharpur or Tuljapur?
+      a: Yes, as a two or three day trip. Send the temples and we plan the order.
+  stops: []
+hi:
+  name: कोल्हापुर
+  temple: महालक्ष्मी (अंबाबाई) मंदिर
+  title: ""
+  description: ""
+  intro: कोल्हापुर का महालक्ष्मी मंदिर, जिसे भक्त अंबाबाई कहते हैं, शक्तिपीठों में गिना जाता है। पुणे से पूरा रास्ता हाईवे का है, इसलिए यह लंबी यात्रा भी आसान रहती है।
+  driveTime: एक तरफ़ लगभग 5 घंटे
+  tripLength: उसी दिन वापसी या एक रात का ठहराव
+  roads:
+    - name: सातारा और कराड होकर, बेंगलुरु हाईवे से
+      note: पूरा रास्ता हाईवे
+      stops: [पुणे, खेड शिवापुर, सातारा, कराड, कोल्हापुर]
+    - name: ज्योतिबा के साथ, पहाड़ी रास्ते से
+      note: ज्योतिबा मंदिर जुड़ जाता है
+      stops: [पुणे, सातारा, कराड, वाडी रत्नागिरी, कोल्हापुर]
+  tips:
+    - title: नवरात्रि मुख्य उत्सव है।
+      text: शुक्रवार और मंगलवार को साल भर भीड़ रहती है।
+    - title: किरणोत्सव साल में दो बार होता है।
+      text: जनवरी के अंत और नवंबर के कुछ दिनों में डूबते सूरज की किरणें देवी तक पहुँचती हैं। तारीख़ें मंदिर घोषित करता है।
+    - title: पुराने शहर में गाड़ियों के लिए जगह कम है।
+      text: उस दिन के ट्रैफ़िक नियम जितना पास जाने दें, ड्राइवर आपको मंदिर के उतने पास छोड़ता है। थोड़ा पैदल चलना होगा।
+  addons:
+    - name: ज्योतिबा, वाडी रत्नागिरी
+      note: शहर के उत्तर-पश्चिम में पहाड़ी मंदिर
+    - name: नरसोबावाड़ी
+      note: श्री दत्तात्रेय का स्थान, कृष्णा और पंचगंगा के संगम पर
+    - name: पन्हाला
+      note: पहाड़ी क़िला, आधा दिन और
+  faqs:
+    - q: क्या हम उसी दिन जाकर लौट सकते हैं?
+      a: हाँ। पूरा रास्ता हाईवे का है, इसलिए जल्दी निकलने पर उसी रात घर पहुँच जाते हैं।
+    - q: क्या ज्योतिबा और नरसोबावाड़ी जोड़ सकते हैं?
+      a: हाँ। दोनों के साथ कोल्हापुर में एक रात रुकने की योजना बनाएँ।
+    - q: क्या कोल्हापुर को पंढरपुर या तुलजापुर के साथ जोड़ सकते हैं?
+      a: हाँ, दो या तीन दिन की यात्रा के रूप में। मंदिर भेजें, हम क्रम तय करते हैं।
+  stops: []
+mr:
+  name: कोल्हापूर
+  temple: महालक्ष्मी (अंबाबाई) मंदिर
+  title: ""
+  description: ""
+  intro: कोल्हापूरचे महालक्ष्मी मंदिर, भाविकांची अंबाबाई, शक्तिपीठांमध्ये गणले जाते. पुण्याहून संपूर्ण रस्ता महामार्गाचा आहे, त्यामुळे हा लांबचा प्रवासही सोपा होतो.
+  driveTime: एका बाजूने साधारण 5 तास
+  tripLength: त्याच दिवशी परत किंवा एक रात्र मुक्काम
+  roads:
+    - name: सातारा आणि कराड मार्गे, बेंगळुरू महामार्गाने
+      note: संपूर्ण रस्ता महामार्ग
+      stops: [पुणे, खेड शिवापूर, सातारा, कराड, कोल्हापूर]
+    - name: जोतिबासह, डोंगराच्या रस्त्याने
+      note: जोतिबा मंदिर जोडले जाते
+      stops: [पुणे, सातारा, कराड, वाडी रत्नागिरी, कोल्हापूर]
+  tips:
+    - title: नवरात्र हा मुख्य उत्सव आहे.
+      text: शुक्रवारी आणि मंगळवारी वर्षभर गर्दी असते.
+    - title: किरणोत्सव वर्षातून दोनदा होतो.
+      text: जानेवारीअखेर आणि नोव्हेंबरमधील काही दिवस मावळत्या सूर्याची किरणे देवीपर्यंत पोहोचतात. तारखा मंदिर जाहीर करते.
+    - title: जुन्या शहरात गाड्यांना जागा कमी आहे.
+      text: त्या दिवशीचे वाहतूक नियम जेवढे जवळ जाऊ देतील तेवढ्या जवळ चालक तुम्हाला सोडतो. थोडे चालावे लागेल.
+  addons:
+    - name: जोतिबा, वाडी रत्नागिरी
+      note: शहराच्या वायव्येला डोंगरावरील मंदिर
+    - name: नरसोबावाडी
+      note: श्री दत्तात्रेयांचे स्थान, कृष्णा-पंचगंगा संगमावर
+    - name: पन्हाळा
+      note: गिरिदुर्ग, आणखी अर्धा दिवस
+  faqs:
+    - q: त्याच दिवशी जाऊन परत येता येईल का?
+      a: हो. संपूर्ण रस्ता महामार्गाचा आहे, त्यामुळे पहाटे निघाल्यास त्याच रात्री घरी पोहोचता.
+    - q: जोतिबा आणि नरसोबावाडी जोडता येईल का?
+      a: हो. दोन्हींसह कोल्हापुरात एक रात्र मुक्कामाचे नियोजन करा.
+    - q: कोल्हापूर पंढरपूर किंवा तुळजापूरसोबत जोडता येईल का?
+      a: हो, दोन किंवा तीन दिवसांचा प्रवास म्हणून. मंदिरे पाठवा, आम्ही क्रम ठरवतो.
+  stops: []

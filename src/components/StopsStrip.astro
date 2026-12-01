@@ -1,0 +1,7 @@
+---
+interface Props { stops: string[]; yatra?: boolean }
+const { stops, yatra = false } = Astro.props;
+---
+<ol class:list={['stops', { 'stops--yatra': yatra }]}>
+  {stops.map((stop) => <li>{stop}</li>)}
+</ol>

@@ -1,0 +1,34 @@
+---
+import type { Fares, RouteView } from '../lib/data';
+import { formatInr, priceRoute } from '../lib/view';
+import { pick, t, type Locale } from '../lib/i18n';
+interface Props { locale: Locale; route: RouteView; fares: Fares }
+const { locale, route, fares } = Astro.props;
+const priced = priceRoute(locale, route, fares).filter((p) => p.result && p.text);
+const included = fares.charges.filter((c) => c.active && c.show === 'included' && c.amount > 0);
+---
+<div class="table-box">
+  <table class="ftable">
+    <thead>
+      <tr>
+        <th scope="col">{t(locale, 'route.car')}</th>
+        <th scope="col">{t(locale, 'route.distance')}</th>
+        {included.map((c) => <th scope="col">{pick(c.name, locale)}</th>)}
+        <th scope="col" class="ftable__fare" style="font-size:inherit">{t(locale, 'route.fareLabel')}</th>
+      </tr>
+    </thead>
+    <tbody>
+      {priced.map((p) => (
+        <tr>
+          <th scope="row">{p.name} <small>· {t(locale, 'fare.passengers', { n: p.vehicle.seats })}</small></th>
+          <td>{p.text!.kmLine}</td>
+          {included.map((c) => {
+            const line = p.result!.lines.find((l) => l.id === c.id);
+            return <td>{line ? formatInr(line.amount) : '–'}</td>;
+          })}
+          <td class="ftable__fare num">{p.text!.total}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>

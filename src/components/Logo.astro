@@ -1,0 +1,11 @@
+---
+interface Props { size?: number; label?: string }
+const { size = 38, label } = Astro.props;
+const h = Math.round(size * 1.2);
+---
+<svg width={size} height={h} viewBox="0 0 40 48" role={label ? 'img' : undefined} aria-label={label} aria-hidden={label ? undefined : 'true'}>
+  <path d="M4 46V20a16 16 0 0 1 32 0v26z" fill="#fff" stroke="#1D2320" stroke-width="2.5"/>
+  <path d="M4 22v-2a16 16 0 0 1 32 0v2z" fill="#F6C21A" stroke="#1D2320" stroke-width="2.5"/>
+  <path d="M20 27l5 6v3h2v8H13v-8h2v-3z" fill="#0F6B47"/>
+  <path d="M20 27v-6l5 2-5 2" fill="#E4611A" stroke="#E4611A" stroke-width="1" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,45 @@
+---
+import { getSettings } from '../lib/data';
+import { shortPhone, telHref, whatsappHref } from '../lib/view';
+import { pick, url, t, type Locale } from '../lib/i18n';
+interface Props { locale: Locale; heading?: string; waHref?: string }
+const { locale, heading, waHref } = Astro.props;
+const settings = getSettings();
+const area = pick(settings.serviceArea, locale) ?? '';
+const explore = [
+  ['/routes/', 'nav.routes'], ['/fares/', 'nav.fares'], ['/guides/', 'nav.guides'],
+  ['/about/', 'nav.about'], ['/contact/', 'nav.contact'], ['/terms/', 'nav.terms'],
+];
+---
+<footer class="site-footer">
+  <div class="wrap site-footer__in">
+    <div class="site-footer__cta">
+      <h2>{heading ?? t(locale, 'footer.h2')}</h2>
+      <div class="btn-row btn-row--auto">
+        <a class="btn btn--yellow" href={waHref ?? whatsappHref(locale, settings)}>{t(locale, 'cta.whatsapp')}</a>
+        <a class="btn btn--on-green" href={telHref(settings)}>{t(locale, 'cta.call', { phone: shortPhone(settings) })}</a>
+      </div>
+    </div>
+    <div class="site-footer__col">
+      <b>{t(locale, 'footer.explore')}</b>
+      {explore.map(([href, key]) => <div><a href={url(locale, href)}>{t(locale, key)}</a></div>)}
+    </div>
+    <div class="site-footer__col">
+      <b>{t(locale, 'footer.reach')}</b>
+      <div>{settings.businessName}</div>
+      <div><a href={telHref(settings)}>{settings.phone}</a></div>
+      {area && <div>{t(locale, 'footer.pickup', { area })}</div>}
+      {settings.address && <div>{settings.address}</div>}
+      {settings.hours && <div>{settings.hours}</div>}
+      {settings.instagram && <div><a href={settings.instagram} rel="noopener">Instagram</a></div>}
+      {settings.facebook && <div><a href={settings.facebook} rel="noopener">Facebook</a></div>}
+      {settings.youtube && <div><a href={settings.youtube} rel="noopener">YouTube</a></div>}
+      {settings.googleProfileUrl && <div><a href={settings.googleProfileUrl} rel="noopener">Google</a></div>}
+    </div>
+  </div>
+  <div class="wrap site-footer__base">© {new Date().getFullYear()} {settings.businessName}. {t(locale, 'footer.rights')}</div>
+</footer>
+<div class="callbar">
+  <a class="btn btn--on-green" href={telHref(settings)}>{t(locale, 'cta.call', { phone: '' }).trim()}</a>
+  <a class="btn btn--yellow" href={waHref ?? whatsappHref(locale, settings)}>{t(locale, 'cta.whatsapp')}</a>
+</div>

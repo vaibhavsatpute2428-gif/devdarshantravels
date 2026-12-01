@@ -1,0 +1,18 @@
+---
+// A yellow-topped kilometre stone with the destination in both scripts.
+interface Props { top: string; middle: string; km: number; unit: string; label: string }
+const { top, middle, km, unit, label } = Astro.props;
+const fit = (text: string, base: number, comfortable: number, min: number) =>
+  Math.max(min, Math.round(text.length <= comfortable ? base : (base * comfortable) / text.length));
+const topSize = fit(top, 46, 7, 20);
+const midSize = fit(middle, 30, 8, 13);
+const kmSize = String(km).length > 3 ? 60 : 76;
+---
+<svg class="rhero__stone" role="img" aria-label={label} viewBox="0 0 220 300">
+  <path d="M10 292V110a100 100 0 0 1 200 0v182z" fill="#FFFFFF" stroke="#1D2320" stroke-width="5"/>
+  <path d="M10 132v-22a100 100 0 0 1 200 0v22z" fill="#F6C21A" stroke="#1D2320" stroke-width="5"/>
+  <text x="110" y="104" text-anchor="middle" font-family="'Anek Devanagari Variable', 'Mukta', sans-serif" font-weight="700" font-size={topSize} fill="#1D2320">{top}</text>
+  <text x="110" y="180" text-anchor="middle" font-family="'Anek Devanagari Variable', 'Mukta', sans-serif" font-weight="700" font-size={midSize} letter-spacing="1.5" fill="#1D2320">{middle.toUpperCase()}</text>
+  <text x="110" y="252" text-anchor="middle" font-family="'Anek Devanagari Variable', 'Mukta', sans-serif" font-weight="800" font-size={kmSize} fill="#1D2320">{km}</text>
+  <text x="110" y="278" text-anchor="middle" font-family="'Mukta', sans-serif" font-weight="700" font-size="19" fill="#1D2320">{unit}</text>
+</svg>

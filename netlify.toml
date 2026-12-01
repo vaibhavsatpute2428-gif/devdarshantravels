@@ -1,0 +1,7 @@
+# Used only if the site is hosted on Netlify. Cloudflare ignores this file.
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"

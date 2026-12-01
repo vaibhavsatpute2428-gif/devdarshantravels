@@ -1,0 +1,180 @@
+---
+import Layout from '../../components/Layout.astro';
+import Toran from '../../components/Toran.astro';
+import Milestone from '../../components/Milestone.astro';
+import Estimator from '../../components/Estimator.astro';
+import FareTable from '../../components/FareTable.astro';
+import RouteBoard from '../../components/RouteBoard.astro';
+import StopsStrip from '../../components/StopsStrip.astro';
+import Arrow from '../../components/Arrow.astro';
+import Faq from '../../components/Faq.astro';
+import { getFares, getRoute, getRoutes, getRouteSlugs, getSettings } from '../../lib/data';
+import { breadcrumbLd, faqLd, serviceLd } from '../../lib/seo';
+import { altName, brandTitle, fareSummary, priceRoute, whatsappHref } from '../../lib/view';
+import { DEFAULT_LOCALE, LOCALES, joinList, pick, t, url, type Locale } from '../../lib/i18n';
+
+export function getStaticPaths() {
+  return LOCALES.flatMap((locale) =>
+    getRouteSlugs().map((slug) => ({ params: { locale: locale === DEFAULT_LOCALE ? undefined : locale, slug }, props: { locale, slug } })),
+  );
+}
+const { locale, slug } = Astro.props as { locale: Locale; slug: string };
+
+const settings = getSettings();
+const fares = getFares();
+const route = getRoute(slug, locale)!;
+const isPackage = route.kind === 'package';
+const priced = priceRoute(locale, route, fares);
+const hasFare = priced.some((p) => p.text);
+const summary = fareSummary(locale, route, fares);
+const alt = altName(route, locale);
+const devanagari = locale === 'en' ? alt.text : route.name;
+const latin = locale === 'en' ? route.name : alt.text;
+const site = Astro.site!.href;
+const pageUrl = new URL(url(locale, slug), site).href;
+
+const h1 = t(locale, isPackage ? 'pkg.h1' : 'route.h1', { name: route.name });
+const title = route.title || brandTitle(locale, isPackage
+  ? t(locale, 'pkg.title', { name: route.name })
+  : summary ? t(locale, 'route.title', { name: route.name, fares: summary }) : t(locale, 'route.titleNoFare', { name: route.name }));
+const description = route.description || (isPackage
+  ? t(locale, 'pkg.description', { name: route.name, stops: route.stops.join(', ') })
+  : summary ? t(locale, 'route.description', { name: route.name, temple: route.temple || route.name, km: route.km ?? '', fares: summary }) : route.intro);
+
+// The cost question is written from the live rates, so it can never go stale.
+const included = fares.charges.filter((c) => c.active && c.show === 'included' && c.amount > 0).map((c) => pick(c.name, locale)!);
+const actuals = fares.charges.filter((c) => c.active && c.show === 'actuals').map((c) => pick(c.name, locale)!);
+const fixedPriced = Object.keys(route.fixedPrices).length > 0;
+const costFaq = hasFare && !isPackage
+  ? [{
+      q: t(locale, 'route.costQ', { name: route.name }),
+      a: [
+        fixedPriced ? `${summary}.` : t(locale, 'route.costA', { list: joinList(locale, summary.split(', ')), km: route.km ?? '' }),
+        !fixedPriced && included.length ? t(locale, 'route.costIncl', { charges: included.join(', ') }) : '',
+        actuals.length ? t(locale, 'route.costActuals', { list: actuals.join(', ') }) : '',
+      ].filter(Boolean).join(' '),
+    }]
+  : [];
+const faqs = [...costFaq, ...route.faqs];
+
+const others = getRoutes(locale).filter((r) => r.slug !== slug && r.kind === route.kind).slice(0, 4);
+const related = others.length ? others : getRoutes(locale).filter((r) => r.slug !== slug).slice(0, 4);
+const crumbs = [
+  { name: t(locale, 'route.home'), url: new URL(url(locale, '/'), site).href },
+  { name: t(locale, 'nav.routes'), url: new URL(url(locale, '/routes/'), site).href },
+  { name: route.name, url: pageUrl },
+];
+const jsonLd = [
+  serviceLd({ siteUrl: site, pageUrl, name: h1, description, offers: priced.filter((p) => p.result).map((p) => ({ name: p.name, price: p.result!.total })) }),
+  breadcrumbLd(crumbs),
+  ...(faqs.length ? [faqLd(faqs)] : []),
+];
+const footerWa = whatsappHref(locale, settings, { name: route.name, isYatra: isPackage, km: route.km, total: null });
+---
+<Layout locale={locale} title={title} description={description} path={`/${slug}/`} jsonLd={jsonLd}
+  footerHeading={t(locale, 'route.ready', { name: route.name })} footerWaHref={footerWa}>
+  <section class="rhero">
+    <Toran />
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href={url(locale, '/')}>{t(locale, 'route.home')}</a> / <a href={url(locale, '/routes/')}>{t(locale, 'nav.routes')}</a> / {route.name}
+      </nav>
+      <div class="rhero__in">
+        {route.km && !isPackage && (
+          <Milestone top={devanagari || route.name} middle={latin || route.name} km={Math.round(route.km / 2)} unit={t(locale, 'route.eachWay')}
+            label={t(locale, 'route.milestone', { name: route.name, km: Math.round(route.km / 2) })} />
+        )}
+        <div class="rhero__copy">
+          <div class="rhero__head">
+            {route.chant && <p class="chant" lang="mr">॥ {route.chant} ॥</p>}
+            <h1>{h1}</h1>
+            {alt.text && alt.text !== route.name && !isPackage && <p class="subname" lang={alt.lang}>{t(alt.lang, 'route.h1', { name: alt.text })}</p>}
+          </div>
+          <p class="lede rhero__lede">{route.intro}</p>
+          <dl class="keyfacts">
+            {route.km && <div><dt>{t(locale, 'route.roundTrip')}</dt><dd>{route.km} km</dd></div>}
+            {isPackage && route.stops.length > 0 && <div><dt>{t(locale, 'routes.packages')}</dt><dd>{t(locale, 'yatras.temples', { n: route.stops.length })}</dd></div>}
+            {route.driveTime && <div><dt>{t(locale, 'route.driveTime')}</dt><dd>{route.driveTime}</dd></div>}
+            {route.tripLength && <div><dt>{t(locale, 'route.tripLength')}</dt><dd>{route.tripLength}</dd></div>}
+          </dl>
+        </div>
+        <div class="rhero__side">
+          <Estimator locale={locale} routes={[route]} fares={fares} settings={settings} fixed={route} />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {isPackage && route.stops.length > 0 && (
+    <section class="section wrap">
+      <h2>{t(locale, 'pkg.stopsH2')}</h2>
+      <div class="card" style="margin-top:28px"><StopsStrip stops={route.stops} yatra /></div>
+      <p class="soft" style="margin-top:16px">{t(locale, 'pkg.fareNote')}</p>
+    </section>
+  )}
+
+  {hasFare && !isPackage && (
+    <section class="section wrap">
+      <h2>{t(locale, 'route.fareH2', { name: route.name })}</h2>
+      <div style="margin-top:28px"><FareTable locale={locale} route={route} fares={fares} /></div>
+      <p class="soft" style="margin-top:16px">
+        {actuals.length > 0 && `${t(locale, 'fares.atActuals')}: ${actuals.join(', ')}. `}{t(locale, 'fares.finalNote')}
+      </p>
+    </section>
+  )}
+
+  {route.roads.length > 0 && (
+    <section class="section wrap">
+      <h2>{t(locale, 'route.roadsH2', { name: route.name })}</h2>
+      <p class="soft" style="margin:20px 0 32px;max-width:640px">{t(locale, 'route.roadsSub')}</p>
+      <div class="stack">
+        {route.roads.map((road) => (
+          <div class="card">
+            <div class="strip-head"><h3 style="font-size:28px">{road.name}</h3>{road.note && <span>{road.note}</span>}</div>
+            <StopsStrip stops={road.stops} />
+          </div>
+        ))}
+      </div>
+    </section>
+  )}
+
+  {(route.tips.length > 0 || route.addons.length > 0) && (
+    <section class="section wrap">
+      <div class="cards" style="gap:48px 64px">
+        {route.tips.length > 0 && (
+          <div style="flex:1 1 420px">
+            <h2>{t(locale, route.kind === 'intercity' ? 'route.tipsH2City' : 'route.tipsH2')}</h2>
+            <ul class="rules" style="margin-top:28px">
+              {route.tips.map((tip) => <li><strong>{tip.title}</strong> {tip.text}</li>)}
+            </ul>
+          </div>
+        )}
+        {route.addons.length > 0 && (
+          <div style="flex:1 1 380px">
+            <h2>{t(locale, 'route.addonsH2')}</h2>
+            <div class="stack" style="margin-top:28px">
+              {route.addons.map((a) => (
+                <div class="card addon"><div><b>{a.name}</b><span>{a.note}</span></div></div>
+              ))}
+            </div>
+          </div>
+        )}
+      </div>
+    </section>
+  )}
+
+  {faqs.length > 0 && (
+    <section class="section wrap wrap--narrow">
+      <h2 style="margin-bottom:28px">{isPackage ? t(locale, 'faq.h2') : t(locale, 'route.faqH2', { name: route.name })}</h2>
+      <Faq items={faqs} />
+    </section>
+  )}
+
+  {related.length > 0 && (
+    <section class="section wrap">
+      <h2 style="margin-bottom:28px">{t(locale, 'route.relatedH2')}</h2>
+      <RouteBoard locale={locale} routes={related} fares={fares} />
+      <p style="margin-top:20px"><a class="text-link" href={url(locale, '/routes/')}>{t(locale, 'routes.all')} →</a></p>
+    </section>
+  )}
+</Layout>

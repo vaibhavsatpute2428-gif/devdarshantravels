@@ -1,0 +1,42 @@
+---
+import Layout from '../../components/Layout.astro';
+import Toran from '../../components/Toran.astro';
+import RouteBoard from '../../components/RouteBoard.astro';
+import { getFares, getRoutes, getSettings } from '../../lib/data';
+import { breadcrumbLd } from '../../lib/seo';
+import { whatsappHref } from '../../lib/view';
+import { localeParams, t, url, type Locale } from '../../lib/i18n';
+
+export function getStaticPaths() { return localeParams(); }
+const { locale } = Astro.props as { locale: Locale };
+const settings = getSettings();
+const fares = getFares();
+const all = getRoutes(locale);
+const groups = [
+  { id: 'temples', title: t(locale, 'routes.temples'), routes: all.filter((r) => r.kind === 'temple') },
+  { id: 'packages', title: t(locale, 'routes.packages'), routes: all.filter((r) => r.kind === 'package') },
+  { id: 'cities', title: t(locale, 'routes.cities'), routes: all.filter((r) => r.kind === 'intercity') },
+].filter((g) => g.routes.length);
+const site = Astro.site!.href;
+const crumbs = breadcrumbLd([
+  { name: t(locale, 'route.home'), url: new URL(url(locale, '/'), site).href },
+  { name: t(locale, 'nav.routes'), url: new URL(url(locale, '/routes/'), site).href },
+]);
+---
+<Layout locale={locale} title={t(locale, 'routes.title')} description={t(locale, 'routes.description')} path="/routes/" jsonLd={[crumbs]}>
+  <section class="rhero">
+    <Toran />
+    <div class="wrap" style="padding-block:clamp(32px,5vw,56px)">
+      <h1>{t(locale, 'routes.h2')}</h1>
+      <p class="lede" style="margin-top:20px;max-width:680px">{t(locale, 'routes.sub')}</p>
+    </div>
+  </section>
+  {groups.map((g, i) => (
+    <section class="section wrap" id={g.id}>
+      <h2 style="margin-bottom:28px">{g.title}</h2>
+      <RouteBoard locale={locale} routes={g.routes} fares={fares}
+        footText={i === groups.length - 1 ? t(locale, 'routes.elsewhere') : undefined}
+        footHref={whatsappHref(locale, settings)} footLink={t(locale, 'cta.askFare')} />
+    </section>
+  ))}
+</Layout>

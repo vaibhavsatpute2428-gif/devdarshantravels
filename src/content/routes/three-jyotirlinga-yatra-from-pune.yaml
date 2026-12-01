@@ -1,0 +1,77 @@
+en:
+  pageAddress: three-jyotirlinga-yatra-from-pune
+  kind: package
+  order: 22
+  km: ""
+  days: 2
+  confirm: false
+  chant: हर हर महादेव
+  fixedPrices: []
+  name: Three Jyotirlinga yatra
+  temple: ""
+  title: ""
+  description: ""
+  intro: Three of the twelve Jyotirlingas lie within reach of Pune. Bhimashankar is in the Sahyadri forest, Trimbakeshwar at the source of the Godavari, and Grishneshwar beside the Ellora Caves.
+  driveTime: ""
+  tripLength: Usually 2 to 3 days
+  roads: []
+  tips:
+    - title: Shravan is the season.
+      text: Many families do this yatra in the month of Shravan. Mondays are the most crowded.
+    - title: Bhimashankar is a forest road.
+      text: The last stretch climbs through the ghats and is slow in the monsoon. It is best driven in daylight.
+    - title: Want all five in Maharashtra?
+      text: Aundha Nagnath and Parli Vaijnath can be added with two more days.
+  addons: []
+  faqs:
+    - q: How many days are needed?
+      a: Two days if you keep moving, three for a comfortable pace with time at Ellora.
+    - q: Can elders manage it?
+      a: Yes, with care at Bhimashankar, where a long flight of steps leads down to the temple. The other two have a short walk.
+  stops: [Bhimashankar, Trimbakeshwar, Grishneshwar]
+hi:
+  name: तीन ज्योतिर्लिंग यात्रा
+  temple: ""
+  title: ""
+  description: ""
+  intro: बारह में से तीन ज्योतिर्लिंग पुणे की पहुँच में हैं। भीमाशंकर सह्याद्रि के जंगल में है, त्र्यंबकेश्वर गोदावरी के उद्गम पर, और घृष्णेश्वर एलोरा की गुफाओं के पास।
+  driveTime: ""
+  tripLength: आम तौर पर 2 से 3 दिन
+  roads: []
+  tips:
+    - title: श्रावण इसका मौसम है।
+      text: कई परिवार यह यात्रा श्रावण महीने में करते हैं। सोमवार को सबसे ज़्यादा भीड़ रहती है।
+    - title: भीमाशंकर का रास्ता जंगल से गुज़रता है।
+      text: आख़िरी हिस्सा घाट से चढ़ता है और बरसात में धीमा रहता है। इसे दिन के उजाले में तय करना बेहतर है।
+    - title: महाराष्ट्र के पाँचों ज्योतिर्लिंग चाहिए?
+      text: औंढा नागनाथ और परली वैजनाथ दो और दिनों में जोड़े जा सकते हैं।
+  addons: []
+  faqs:
+    - q: कितने दिन चाहिए?
+      a: लगातार चलें तो दो दिन, और एलोरा के लिए समय के साथ आराम से करना हो तो तीन दिन।
+    - q: क्या बुज़ुर्ग यह यात्रा कर सकते हैं?
+      a: हाँ, भीमाशंकर में ध्यान रखकर, जहाँ मंदिर तक लंबी सीढ़ियाँ उतरनी पड़ती हैं। बाक़ी दोनों में थोड़ा ही पैदल चलना होता है।
+  stops: [भीमाशंकर, त्र्यंबकेश्वर, घृष्णेश्वर]
+mr:
+  name: तीन ज्योतिर्लिंग यात्रा
+  temple: ""
+  title: ""
+  description: ""
+  intro: बारापैकी तीन ज्योतिर्लिंगे पुण्याच्या आवाक्यात आहेत. भीमाशंकर सह्याद्रीच्या जंगलात, त्र्यंबकेश्वर गोदावरीच्या उगमाशी आणि घृष्णेश्वर वेरूळ लेण्यांशेजारी.
+  driveTime: ""
+  tripLength: बहुधा 2 ते 3 दिवस
+  roads: []
+  tips:
+    - title: श्रावण हा या यात्रेचा काळ.
+      text: अनेक कुटुंबे ही यात्रा श्रावण महिन्यात करतात. सोमवारी सर्वाधिक गर्दी असते.
+    - title: भीमाशंकरचा रस्ता जंगलातून जातो.
+      text: शेवटचा टप्पा घाटातून चढतो आणि पावसाळ्यात संथ असतो. तो दिवसाउजेडी पार करणे चांगले.
+    - title: महाराष्ट्रातील पाचही ज्योतिर्लिंगे हवीत?
+      text: औंढा नागनाथ आणि परळी वैजनाथ आणखी दोन दिवसांत जोडता येतात.
+  addons: []
+  faqs:
+    - q: किती दिवस लागतात?
+      a: सलग प्रवास केल्यास दोन दिवस, आणि वेरूळसाठी वेळ ठेवून निवांत करायचे असल्यास तीन दिवस.
+    - q: ज्येष्ठांना ही यात्रा जमेल का?
+      a: हो, भीमाशंकरला काळजी घेतल्यास; तिथे मंदिरापर्यंत बऱ्याच पायऱ्या उतराव्या लागतात. इतर दोन्ही ठिकाणी थोडेच चालावे लागते.
+  stops: [भीमाशंकर, त्र्यंबकेश्वर, घृष्णेश्वर]

@@ -1,0 +1,119 @@
+en:
+  pageAddress: pune-to-pandharpur-cab
+  kind: temple
+  order: 3
+  km: 444
+  days: 1
+  confirm: false
+  chant: जय हरी विठ्ठल
+  fixedPrices: []
+  name: Pandharpur
+  temple: Vitthal Rukmini Mandir
+  title: ""
+  description: ""
+  intro: Pandharpur, on the bank of the Chandrabhaga, is the home of Vitthal and the destination of every warkari. By road from Pune it is a full day out and back.
+  driveTime: About 5 hours each way
+  tripLength: Same day or overnight
+  roads:
+    - name: Via Indapur and Tembhurni, on the Solapur highway
+      note: The faster road
+      stops: [Pune, Yavat, Bhigwan, Indapur, Tembhurni, Pandharpur]
+    - name: Via Jejuri and Phaltan, the palkhi road
+      note: Passes Jejuri
+      stops: [Pune, Saswad, Jejuri, Phaltan, Malshiras, Pandharpur]
+  tips:
+    - title: Ekadashi is the busy day.
+      text: Every Ekadashi brings a crowd. Ashadhi and Kartiki Ekadashi bring lakhs of warkaris, and the darshan queue runs for many hours.
+    - title: During the Ashadhi wari, the road changes.
+      text: The palkhi road is given over to the procession for days. Tell us your dates and we plan the route around it.
+    - title: There are two kinds of darshan.
+      text: When the queue to touch Vitthal's feet is long, many devotees choose mukh darshan, a view of the deity from a short distance.
+  addons:
+    - name: Tuljapur
+      note: Tulja Bhavani; the two are often done together over two days
+    - name: Akkalkot
+      note: Swami Samarth Maharaj's math, beyond Solapur
+    - name: Jejuri
+      note: Khandoba's hill temple, on the palkhi road
+  faqs:
+    - q: Can we go and return the same day?
+      a: On ordinary days, yes. Leave early and you are home by night. Around Ekadashi the queue can take most of the day, so plan a night's stay.
+    - q: Can you take us for Ashadhi Ekadashi?
+      a: Yes. Book early and expect a longer day. Traffic is slow and vehicles are stopped some distance from the temple.
+    - q: Can we add Tuljapur or Akkalkot?
+      a: Yes. Send the temples you want and the days you have, and we quote one fare for the trip.
+  stops: []
+hi:
+  name: पंढरपुर
+  temple: विट्ठल रुक्मिणी मंदिर
+  title: ""
+  description: ""
+  intro: चंद्रभागा के तट पर बसा पंढरपुर विट्ठल का धाम और हर वारकरी की मंज़िल है। पुणे से सड़क के रास्ते यह आने-जाने की पूरे दिन की यात्रा है।
+  driveTime: एक तरफ़ लगभग 5 घंटे
+  tripLength: उसी दिन वापसी या एक रात का ठहराव
+  roads:
+    - name: इंदापुर और टेंभुर्णी होकर, सोलापुर हाईवे से
+      note: तेज़ रास्ता
+      stops: [पुणे, यवत, भिगवण, इंदापुर, टेंभुर्णी, पंढरपुर]
+    - name: जेजुरी और फलटण होकर, पालकी मार्ग से
+      note: रास्ते में जेजुरी
+      stops: [पुणे, सासवड, जेजुरी, फलटण, माळशिरस, पंढरपुर]
+  tips:
+    - title: एकादशी को भीड़ रहती है।
+      text: हर एकादशी पर भीड़ होती है। आषाढ़ी और कार्तिकी एकादशी पर लाखों वारकरी आते हैं और दर्शन की कतार कई घंटों की होती है।
+    - title: आषाढ़ी वारी के दौरान रास्ता बदलता है।
+      text: पालकी मार्ग कई दिनों तक यात्रा के लिए रहता है। अपनी तारीख़ें बताएँ, हम उसी हिसाब से रास्ता तय करते हैं।
+    - title: दर्शन दो तरह के होते हैं।
+      text: जब विट्ठल के चरण स्पर्श की कतार लंबी हो, तो कई भक्त मुख दर्शन करते हैं, यानी थोड़ी दूरी से भगवान के दर्शन।
+  addons:
+    - name: तुलजापुर
+      note: तुलजा भवानी; दोनों अक्सर दो दिनों में साथ किए जाते हैं
+    - name: अक्कलकोट
+      note: स्वामी समर्थ महाराज का मठ, सोलापुर के आगे
+    - name: जेजुरी
+      note: खंडोबा का पहाड़ी मंदिर, पालकी मार्ग पर
+  faqs:
+    - q: क्या हम उसी दिन जाकर लौट सकते हैं?
+      a: आम दिनों में हाँ। जल्दी निकलें तो रात तक घर पहुँच जाते हैं। एकादशी के आसपास कतार में दिन का बड़ा हिस्सा लग सकता है, इसलिए एक रात रुकने की योजना बनाएँ।
+    - q: क्या आप आषाढ़ी एकादशी पर ले जा सकते हैं?
+      a: हाँ। जल्दी बुक करें और लंबे दिन के लिए तैयार रहें। ट्रैफ़िक धीमा रहता है और गाड़ियाँ मंदिर से कुछ दूरी पर रोक दी जाती हैं।
+    - q: क्या तुलजापुर या अक्कलकोट जोड़ सकते हैं?
+      a: हाँ। जो मंदिर चाहिए और जितने दिन हैं, वह भेजें; हम पूरी यात्रा का एक किराया बताएँगे।
+  stops: []
+mr:
+  name: पंढरपूर
+  temple: विठ्ठल रुक्मिणी मंदिर
+  title: ""
+  description: ""
+  intro: चंद्रभागेच्या तीरावरचे पंढरपूर हे विठ्ठलाचे धाम आणि प्रत्येक वारकऱ्याचे ध्येय आहे. पुण्याहून रस्त्याने हा जाऊन-येऊन पूर्ण दिवसाचा प्रवास आहे.
+  driveTime: एका बाजूने साधारण 5 तास
+  tripLength: त्याच दिवशी परत किंवा एक रात्र मुक्काम
+  roads:
+    - name: इंदापूर आणि टेंभुर्णी मार्गे, सोलापूर महामार्गाने
+      note: जलद रस्ता
+      stops: [पुणे, यवत, भिगवण, इंदापूर, टेंभुर्णी, पंढरपूर]
+    - name: जेजुरी आणि फलटण मार्गे, पालखी मार्गाने
+      note: वाटेत जेजुरी
+      stops: [पुणे, सासवड, जेजुरी, फलटण, माळशिरस, पंढरपूर]
+  tips:
+    - title: एकादशीला गर्दी असते.
+      text: प्रत्येक एकादशीला गर्दी होते. आषाढी आणि कार्तिकी एकादशीला लाखो वारकरी येतात आणि दर्शनाची रांग अनेक तासांची असते.
+    - title: आषाढी वारीच्या काळात रस्ता बदलतो.
+      text: पालखी मार्ग अनेक दिवस सोहळ्यासाठी राखीव असतो. तुमच्या तारखा सांगा, आम्ही त्यानुसार मार्ग ठरवतो.
+    - title: दर्शन दोन प्रकारचे असते.
+      text: पदस्पर्श दर्शनाची रांग लांब असते तेव्हा अनेक भाविक मुखदर्शन घेतात, म्हणजे थोड्या अंतरावरून देवाचे दर्शन.
+  addons:
+    - name: तुळजापूर
+      note: तुळजाभवानी; दोन्ही ठिकाणे अनेकदा दोन दिवसांत एकत्र केली जातात
+    - name: अक्कलकोट
+      note: स्वामी समर्थ महाराजांचा मठ, सोलापूरच्या पुढे
+    - name: जेजुरी
+      note: खंडोबाचे गडावरील मंदिर, पालखी मार्गावर
+  faqs:
+    - q: त्याच दिवशी जाऊन परत येता येईल का?
+      a: साध्या दिवशी हो. लवकर निघाल्यास रात्रीपर्यंत घरी पोहोचता. एकादशीच्या आसपास रांगेत दिवसाचा मोठा भाग जाऊ शकतो, म्हणून एक रात्र मुक्कामाचे नियोजन करा.
+    - q: आषाढी एकादशीला घेऊन जाल का?
+      a: हो. लवकर बुक करा आणि लांबच्या दिवसाची तयारी ठेवा. वाहतूक संथ असते आणि गाड्या मंदिरापासून काही अंतरावर थांबवल्या जातात.
+    - q: तुळजापूर किंवा अक्कलकोट जोडता येईल का?
+      a: हो. हवी असलेली मंदिरे आणि तुमच्याकडे असलेले दिवस पाठवा, आम्ही संपूर्ण प्रवासाचे एकच भाडे सांगू.
+  stops: []

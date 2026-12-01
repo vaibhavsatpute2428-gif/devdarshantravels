@@ -1,0 +1,19 @@
+---
+import Layout from '../../components/Layout.astro';
+import Toran from '../../components/Toran.astro';
+import { localeParams, t, type Locale } from '../../lib/i18n';
+
+export function getStaticPaths() { return localeParams(); }
+const { locale } = Astro.props as { locale: Locale };
+---
+<Layout locale={locale} title={t(locale, 'terms.title')} description={t(locale, 'terms.description')} path="/terms/">
+  <section class="rhero">
+    <Toran />
+    <div class="wrap wrap--narrow" style="padding-block:clamp(32px,5vw,56px)"><h1>{t(locale, 'terms.h1')}</h1></div>
+  </section>
+  <section class="section wrap wrap--narrow prose">
+    {[1, 2, 3, 4].map((n) => (
+      <><h2>{t(locale, `terms.${n}t`)}</h2><p>{t(locale, `terms.${n}d`)}</p></>
+    ))}
+  </section>
+</Layout>

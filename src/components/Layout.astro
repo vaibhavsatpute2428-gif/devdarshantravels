@@ -1,0 +1,76 @@
+---
+import '@fontsource-variable/anek-devanagari/wdth.css';
+import '@fontsource/mukta/400.css';
+import '@fontsource/mukta/500.css';
+import '@fontsource/mukta/700.css';
+import '../styles/global.css';
+import Header from './Header.astro';
+import Footer from './Footer.astro';
+import { getSettings } from '../lib/data';
+import { localBusinessLd } from '../lib/seo';
+import { HREFLANG, LOCALES, pick, t, url, type Locale } from '../lib/i18n';
+
+interface Props {
+  locale: Locale;
+  title: string;
+  description: string;
+  /** Page address without the language part, e.g. "/fares/". */
+  path: string;
+  jsonLd?: object[];
+  /** Languages this page exists in. Defaults to all three. */
+  alternates?: Locale[];
+  /** Where the language switch goes for a language the page does not exist in. */
+  fallbackPath?: string;
+  noindex?: boolean;
+  ogType?: string;
+  footerHeading?: string;
+  footerWaHref?: string;
+}
+const { locale, title, description, path, jsonLd = [], alternates = LOCALES, fallbackPath = '/', noindex = false, ogType = 'website', footerHeading, footerWaHref } = Astro.props;
+const settings = getSettings();
+const site = Astro.site!.href;
+const abs = (l: Locale, p: string) => new URL(url(l, p), site).href;
+const canonical = abs(locale, path);
+const structured = [localBusinessLd(settings, site), ...jsonLd];
+const announce = settings.announcement.enabled ? pick(settings.announcement.text, locale) : '';
+---
+<!doctype html>
+<html lang={locale}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    {!noindex && <link rel="canonical" href={canonical} />}
+    {alternates.map((l) => <link rel="alternate" hreflang={HREFLANG[l]} href={abs(l, path)} />)}
+    {alternates.includes('en') && <link rel="alternate" hreflang="x-default" href={abs('en', path)} />}
+    {noindex && <meta name="robots" content="noindex" />}
+    <meta property="og:type" content={ogType} />
+    <meta property="og:site_name" content={settings.businessName} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    {!noindex && <meta property="og:url" content={canonical} />}
+    <meta property="og:image" content={new URL('/og.png', site).href} />
+    <meta property="og:locale" content={HREFLANG[locale].replace('-', '_')} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0F6B47" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    {settings.googleSiteVerification && <meta name="google-site-verification" content={settings.googleSiteVerification} />}
+    {structured.map((item) => <script type="application/ld+json" set:html={JSON.stringify(item)} />)}
+    {settings.cloudflareAnalyticsToken && (
+      <script is:inline defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={JSON.stringify({ token: settings.cloudflareAnalyticsToken })}></script>
+    )}
+  </head>
+  <body>
+    <a class="skip" href="#main">{t(locale, 'skip')}</a>
+    {announce && (
+      <div class="announce">
+        {settings.announcement.link ? <a href={settings.announcement.link}>{announce}</a> : announce}
+      </div>
+    )}
+    <Header locale={locale} path={path} alternates={alternates} fallbackPath={fallbackPath} />
+    <main id="main"><slot /></main>
+    <Footer locale={locale} heading={footerHeading} waHref={footerWaHref} />
+  </body>
+</html>

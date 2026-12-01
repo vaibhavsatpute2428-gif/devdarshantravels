@@ -1,0 +1,37 @@
+---
+// The list of destinations, drawn as a roadside distance board.
+import Arrow from './Arrow.astro';
+import type { Fares, RouteView } from '../lib/data';
+import { altName, priceRoute } from '../lib/view';
+import { t, url, type Locale } from '../lib/i18n';
+
+interface Props { locale: Locale; routes: RouteView[]; fares: Fares; footHref?: string; footText?: string; footLink?: string }
+const { locale, routes, fares, footHref, footText, footLink } = Astro.props;
+---
+<div class="board rboard">
+  <div class="board__in">
+    {routes.map((r) => {
+      const alt = altName(r, locale);
+      const priced = priceRoute(locale, r, fares).filter((p) => p.text);
+      return (
+        <a class="rrow" href={url(locale, r.slug)}>
+          <span class="rrow__main">
+            <span class="rrow__name">{r.name} {alt.text && alt.text !== r.name && <span class="rrow__alt" lang={alt.lang}>{alt.text}</span>}</span>
+            <span class="rrow__meta">
+              {r.kind === 'package' ? `${t(locale, 'yatras.temples', { n: r.stops.length })}${r.tripLength ? ' · ' + r.tripLength : ''}` : r.temple}
+              {r.chant && <> · <span class="rrow__chant" lang="mr">{r.chant}</span></>}
+            </span>
+          </span>
+          {r.km && <span class="rrow__km">{r.km}<small> {t(locale, 'fare.roundTrip')}</small></span>}
+          {priced.length > 0
+            ? priced.map((p) => <span class="rrow__fare"><small>{p.name}</small><b>{p.text!.total}</b></span>)
+            : <span class="rrow__fare"><b>{t(locale, 'est.askTitle')}</b></span>}
+          <Arrow />
+        </a>
+      );
+    })}
+    {footText && (
+      <p class="rboard__foot">{footText} {footHref && <a href={footHref}>{footLink}</a>}</p>
+    )}
+  </div>
+</div>

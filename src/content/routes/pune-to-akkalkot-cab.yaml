@@ -1,0 +1,43 @@
+en:
+  kind: temple
+  order: 8
+  km: 680
+  days: 1
+  confirm: false
+  chant: ॐ श्री स्वामी समर्थ
+  fixedPrices: []
+  name: Akkalkot
+  temple: Swami Samarth Maharaj temple
+  title: ""
+  description: ""
+  intro: Akkalkot is the Samadhi place of Shri Swami Samarth Maharaj and is visited by devotees from across Maharashtra. It is a long road trip from Pune, with an overnight stay making darshan and the return journey comfortable.
+  driveTime: About 7 to 8 hours each way
+  tripLength: Overnight is recommended
+  roads:
+    - name: Via Solapur
+      note: The usual highway route
+      stops: [Pune, Indapur, Tembhurni, Solapur, Akkalkot]
+  tips:
+    - title: A 8 am darshan is a good target.
+      text: Leave Pune early and keep enough time for the temple and the Samadhi area.
+    - title: Stay in Akkalkot or Solapur.
+      text: An overnight stay keeps this long journey comfortable for families and elders.
+  addons:
+    - name: Solapur
+      note: Siddheshwar Temple and the night halt
+    - name: Tuljapur
+      note: Combine for a two-day Maharashtra yatra
+  faqs:
+    - q: Can Akkalkot be done in one day?
+      a: It is possible with an extremely early start, but around 14 hours of road travel makes an overnight trip more comfortable.
+    - q: Can Akkalkot and Tuljapur be combined?
+      a: Yes. Two days is the usual plan, with a night in Solapur or Akkalkot.
+  stops: []
+hi:
+  name: अक्कलकोट
+  temple: श्री स्वामी समर्थ महाराज का मंदिर
+  intro: अक्कलकोट श्री स्वामी समर्थ महाराज का समाधि स्थल है और पूरे महाराष्ट्र से श्रद्धालु यहाँ आते हैं। पुणे से यह लंबी सड़क यात्रा है, इसलिए एक रात का ठहराव दर्शन और वापसी दोनों को आरामदायक बनाता है।
+mr:
+  name: अक्कलकोट
+  temple: श्री स्वामी समर्थ महाराज मंदिर
+  intro: अक्कलकोट हे श्री स्वामी समर्थ महाराजांचे समाधिस्थळ असून महाराष्ट्रभरातील भक्त येथे येतात. पुण्याहून हा प्रवास लांब आहे, त्यामुळे एक रात्र मुक्काम दर्शन आणि परतीच्या प्रवासाला सोयीचा करतो.

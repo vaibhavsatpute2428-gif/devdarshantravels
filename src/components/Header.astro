@@ -1,0 +1,38 @@
+---
+import Logo from './Logo.astro';
+import LangSwitch from './LangSwitch.astro';
+import { getSettings } from '../lib/data';
+import { shortPhone, whatsappHref } from '../lib/view';
+import { url, t, type Locale } from '../lib/i18n';
+interface Props { locale: Locale; path: string; alternates: Locale[]; fallbackPath: string }
+const { locale, path, alternates, fallbackPath } = Astro.props;
+const settings = getSettings();
+const links = [
+  { href: '/routes/', label: t(locale, 'nav.routes') },
+  { href: '/fares/', label: t(locale, 'nav.fares') },
+  { href: '/routes/#packages', label: t(locale, 'nav.yatras') },
+  { href: '/guides/', label: t(locale, 'nav.guides') },
+  { href: '/contact/', label: t(locale, 'nav.contact') },
+];
+const here = (href: string) => (href === path ? 'page' : undefined);
+const hrefOf = (href: string) => {
+  const [p, hash] = href.split('#');
+  return url(locale, p) + (hash ? '#' + hash : '');
+};
+---
+<header class="site-header">
+  <div class="wrap site-header__in">
+    <a class="logo" href={url(locale, '/')}>
+      <Logo label={settings.businessName} />
+      <span class="logo__text">
+        <span class="logo__name">Dev Darshan</span>
+        <span class="logo__sub" lang="mr">देव दर्शन ट्रॅव्हल्स · Pune</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      {links.map((l) => <a href={hrefOf(l.href)} aria-current={here(l.href)}>{l.label}</a>)}
+    </nav>
+    <LangSwitch locale={locale} path={path} alternates={alternates} fallbackPath={fallbackPath} />
+    <a class="phone-pill" href={whatsappHref(locale, settings)}>{shortPhone(settings)}</a>
+  </div>
+</header>

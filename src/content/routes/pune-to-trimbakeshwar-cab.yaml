@@ -1,0 +1,119 @@
+en:
+  pageAddress: pune-to-trimbakeshwar-cab
+  kind: temple
+  order: 4
+  km: 458
+  days: 1
+  confirm: false
+  chant: हर हर महादेव
+  fixedPrices: []
+  name: Trimbakeshwar
+  temple: Jyotirlinga near Nashik
+  title: ""
+  description: ""
+  intro: Trimbakeshwar is one of the twelve Jyotirlingas, set at the foot of Brahmagiri where the Godavari rises. Families also come here for pujas such as Narayan Nagbali and Kalsarpa shanti.
+  driveTime: About 5 to 6 hours each way
+  tripLength: Overnight is easier; same day is possible
+  roads:
+    - name: Via Sangamner and Sinnar, on the Nashik highway
+      note: The usual road
+      stops: [Pune, Chakan, Narayangaon, Sangamner, Sinnar, Nashik, Trimbakeshwar]
+    - name: With Shirdi on the way
+      note: Return by the Nashik highway
+      stops: [Pune, Sangamner, Shirdi, Nashik, Trimbakeshwar]
+  tips:
+    - title: Mondays, Shravan and Mahashivratri are the busiest.
+      text: Through the month of Shravan the queue is long every day, and longest on Mondays.
+    - title: Coming for a puja?
+      text: Narayan Nagbali and Kalsarpa pujas take set days and are arranged with a purohit in advance. Tell us the dates and we plan the stay and the return.
+    - title: Leave time for Kushavarta.
+      text: The Kushavarta kund, where pilgrims bathe before darshan, is a short walk from the temple.
+  addons:
+    - name: Panchavati, Nashik
+      note: Ramkund and the Kalaram Mandir, on the way back
+    - name: Shirdi
+      note: About 90 km from Nashik; add a day
+    - name: Saptashrungi, Vani
+      note: The hill shrine of the Devi, north of Nashik
+  faqs:
+    - q: Can we go and return the same day?
+      a: It can be done with a very early start, but it is a long day on the road. Most families stay one night in Nashik or Trimbak.
+    - q: Can the car stay with us for a three-day puja?
+      a: Yes. Tell us the days and we quote the trip with the car and driver staying with you.
+    - q: Can we see Nashik on the same trip?
+      a: Yes. Panchavati is on the way back and needs two to three hours.
+  stops: []
+hi:
+  name: त्र्यंबकेश्वर
+  temple: नाशिक के पास ज्योतिर्लिंग
+  title: ""
+  description: ""
+  intro: त्र्यंबकेश्वर बारह ज्योतिर्लिंगों में से एक है, ब्रह्मगिरि की तलहटी में, जहाँ से गोदावरी निकलती है। परिवार यहाँ नारायण नागबलि और कालसर्प शांति जैसी पूजाओं के लिए भी आते हैं।
+  driveTime: एक तरफ़ लगभग 5 से 6 घंटे
+  tripLength: एक रात रुकना आसान; उसी दिन वापसी भी संभव
+  roads:
+    - name: संगमनेर और सिन्नर होकर, नाशिक हाईवे से
+      note: आम रास्ता
+      stops: [पुणे, चाकण, नारायणगांव, संगमनेर, सिन्नर, नाशिक, त्र्यंबकेश्वर]
+    - name: रास्ते में शिर्डी के साथ
+      note: वापसी नाशिक हाईवे से
+      stops: [पुणे, संगमनेर, शिर्डी, नाशिक, त्र्यंबकेश्वर]
+  tips:
+    - title: सोमवार, श्रावण और महाशिवरात्रि पर सबसे ज़्यादा भीड़ रहती है।
+      text: पूरे श्रावण महीने में हर दिन लंबी कतार रहती है, और सोमवार को सबसे लंबी।
+    - title: पूजा के लिए आ रहे हैं?
+      text: नारायण नागबलि और कालसर्प पूजा तय दिनों की होती हैं और पुरोहित से पहले से तय की जाती हैं। तारीख़ें बताएँ, हम ठहराव और वापसी की योजना बनाते हैं।
+    - title: कुशावर्त के लिए समय रखें।
+      text: कुशावर्त कुंड, जहाँ यात्री दर्शन से पहले स्नान करते हैं, मंदिर से थोड़ी ही दूर पैदल है।
+  addons:
+    - name: पंचवटी, नाशिक
+      note: रामकुंड और कालाराम मंदिर, वापसी के रास्ते में
+    - name: शिर्डी
+      note: नाशिक से लगभग 90 किमी; एक दिन और जोड़ें
+    - name: सप्तशृंगी, वणी
+      note: देवी का पहाड़ी मंदिर, नाशिक के उत्तर में
+  faqs:
+    - q: क्या हम उसी दिन जाकर लौट सकते हैं?
+      a: बहुत जल्दी निकलने पर हो सकता है, पर सड़क पर दिन लंबा हो जाता है। ज़्यादातर परिवार नाशिक या त्र्यंबक में एक रात रुकते हैं।
+    - q: क्या तीन दिन की पूजा के लिए गाड़ी हमारे साथ रुक सकती है?
+      a: हाँ। दिन बताएँ, हम गाड़ी और ड्राइवर के आपके साथ रुकने सहित यात्रा का किराया बताएँगे।
+    - q: क्या इसी यात्रा में नाशिक देख सकते हैं?
+      a: हाँ। पंचवटी वापसी के रास्ते में है और दो से तीन घंटे लगते हैं।
+  stops: []
+mr:
+  name: त्र्यंबकेश्वर
+  temple: नाशिकजवळील ज्योतिर्लिंग
+  title: ""
+  description: ""
+  intro: त्र्यंबकेश्वर हे बारा ज्योतिर्लिंगांपैकी एक, ब्रह्मगिरीच्या पायथ्याशी, जिथे गोदावरी उगम पावते. नारायण नागबळी आणि कालसर्प शांतीसारख्या पूजांसाठीही कुटुंबे इथे येतात.
+  driveTime: एका बाजूने साधारण 5 ते 6 तास
+  tripLength: एक रात्र मुक्काम सोयीचा; त्याच दिवशी परतही शक्य
+  roads:
+    - name: संगमनेर आणि सिन्नर मार्गे, नाशिक महामार्गाने
+      note: नेहमीचा रस्ता
+      stops: [पुणे, चाकण, नारायणगाव, संगमनेर, सिन्नर, नाशिक, त्र्यंबकेश्वर]
+    - name: वाटेत शिर्डीसह
+      note: परतीला नाशिक महामार्ग
+      stops: [पुणे, संगमनेर, शिर्डी, नाशिक, त्र्यंबकेश्वर]
+  tips:
+    - title: सोमवार, श्रावण आणि महाशिवरात्रीला सर्वाधिक गर्दी असते.
+      text: संपूर्ण श्रावण महिन्यात दररोज लांब रांग असते, आणि सोमवारी सर्वात लांब.
+    - title: पूजेसाठी येत आहात?
+      text: नारायण नागबळी आणि कालसर्प पूजा ठरावीक दिवसांच्या असतात आणि पुरोहितांशी आधी ठरवाव्या लागतात. तारखा सांगा, आम्ही मुक्काम आणि परतीचे नियोजन करतो.
+    - title: कुशावर्तासाठी वेळ ठेवा.
+      text: कुशावर्त कुंड, जिथे यात्रेकरू दर्शनापूर्वी स्नान करतात, मंदिरापासून थोड्याच अंतरावर चालत आहे.
+  addons:
+    - name: पंचवटी, नाशिक
+      note: रामकुंड आणि काळाराम मंदिर, परतीच्या वाटेवर
+    - name: शिर्डी
+      note: नाशिकपासून साधारण 90 किमी; एक दिवस वाढवा
+    - name: सप्तशृंगी, वणी
+      note: देवीचे गडावरील स्थान, नाशिकच्या उत्तरेला
+  faqs:
+    - q: त्याच दिवशी जाऊन परत येता येईल का?
+      a: अगदी पहाटे निघाल्यास शक्य आहे, पण रस्त्यावर दिवस लांबचा होतो. बहुतेक कुटुंबे नाशिक किंवा त्र्यंबकमध्ये एक रात्र मुक्काम करतात.
+    - q: तीन दिवसांच्या पूजेसाठी गाडी आमच्यासोबत थांबू शकेल का?
+      a: हो. दिवस सांगा, गाडी आणि चालक तुमच्यासोबत थांबण्यासह आम्ही प्रवासाचे भाडे सांगू.
+    - q: याच प्रवासात नाशिक पाहता येईल का?
+      a: हो. पंचवटी परतीच्या वाटेवर आहे आणि दोन ते तीन तास लागतात.
+  stops: []

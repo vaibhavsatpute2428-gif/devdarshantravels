@@ -1,0 +1,10 @@
+---
+import { LOCALES, LOCALE_NAMES, url, t, type Locale } from '../lib/i18n';
+interface Props { locale: Locale; path: string; alternates: Locale[]; fallbackPath: string }
+const { locale, path, alternates, fallbackPath } = Astro.props;
+---
+<nav class="lang" aria-label={t(locale, 'lang.label')}>
+  {LOCALES.map((l) => (
+    <a href={url(l, alternates.includes(l) ? path : fallbackPath)} lang={l} hreflang={l} aria-current={l === locale ? 'true' : undefined}>{LOCALE_NAMES[l]}</a>
+  ))}
+</nav>
