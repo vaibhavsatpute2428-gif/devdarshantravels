@@ -29,3 +29,6 @@ announcement:
   link: ""
 googleSiteVerification: "6MztmowENnAcxgO4JRfeasinFRZQBRwoOe3mdIJt6XU"
 cloudflareAnalyticsToken: ""
+googleTagManagerId: "GTM-TMSP9FM8"
+posthogProjectKey: "phc_r4AYuB6ncen9pzR47v7Qmf7grqqbWGGbDtEbpHCaVqDV"
+posthogApiHost: "https://eu.i.posthog.com"

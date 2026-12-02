@@ -37,7 +37,14 @@ const explore = [
       {settings.googleProfileUrl && <div><a href={settings.googleProfileUrl} rel="noopener">Google</a></div>}
     </div>
   </div>
-  <div class="wrap site-footer__base">© {new Date().getFullYear()} {settings.businessName}. {t(locale, 'footer.rights')}</div>
+  <div class="wrap site-footer__base">
+    <span>© {new Date().getFullYear()} {settings.businessName}. {t(locale, 'footer.rights')}</span>
+    {(settings.googleTagManagerId || settings.posthogProjectKey) && (
+      <button class="analytics-preferences" type="button" data-analytics-preferences aria-controls="analytics-consent">
+        {t(locale, 'analytics.consent.preferences')}
+      </button>
+    )}
+  </div>
 </footer>
 <div class="callbar">
   <a class="btn btn--on-green" href={telHref(settings)}>{t(locale, 'cta.call', { phone: '' }).trim()}</a>

@@ -29,6 +29,9 @@ export interface Settings {
   announcement: { enabled: boolean; text: L; link: string };
   googleSiteVerification: string;
   cloudflareAnalyticsToken: string;
+  googleTagManagerId: string;
+  posthogProjectKey: string;
+  posthogApiHost: string;
 }
 
 export interface VehicleInfo extends Vehicle {
@@ -137,6 +140,9 @@ export function getSettings(): Settings {
     },
     googleSiteVerification: text(s.googleSiteVerification),
     cloudflareAnalyticsToken: text(s.cloudflareAnalyticsToken),
+    googleTagManagerId: text(s.googleTagManagerId),
+    posthogProjectKey: text(s.posthogProjectKey),
+    posthogApiHost: text(s.posthogApiHost),
   };
 }
 

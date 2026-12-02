@@ -168,5 +168,11 @@
   "day": "day",
   "days": "days",
   "and": "and",
+  "analytics.consent.message": "We use optional analytics to understand site visits and improve the website. Analytics stays off unless you allow it.",
+  "analytics.consent.allow": "Allow analytics",
+  "analytics.consent.decline": "Decline",
+  "analytics.consent.preferences": "Analytics preferences",
+  "analytics.consent.error": "Your choice could not be saved. Analytics remains off; check your browser storage settings and try again.",
+  "analytics.consent.loadError": "An analytics service could not be loaded. Your preference is saved; please refresh and try again.",
   "brand.name": "Dev Darshan Travels"
 }

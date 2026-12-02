@@ -72,5 +72,139 @@ const announce = settings.announcement.enabled ? pick(settings.announcement.text
     <Header locale={locale} path={path} alternates={alternates} fallbackPath={fallbackPath} />
     <main id="main"><slot /></main>
     <Footer locale={locale} heading={footerHeading} waHref={footerWaHref} />
+    {(settings.googleTagManagerId || settings.posthogProjectKey) && (
+      <>
+        <aside
+          id="analytics-consent"
+          class="analytics-consent"
+          data-analytics-consent
+          data-gtm-id={settings.googleTagManagerId}
+          data-posthog-key={settings.posthogProjectKey}
+          data-posthog-host={settings.posthogApiHost}
+          data-site-host={new URL(site).hostname}
+          data-save-error={t(locale, 'analytics.consent.error')}
+          data-load-error={t(locale, 'analytics.consent.loadError')}
+          aria-label={t(locale, 'analytics.consent.preferences')}
+        >
+          <p>{t(locale, 'analytics.consent.message')}</p>
+          <div class="analytics-consent__actions">
+            <button class="btn btn--yellow" type="button" data-analytics-allow>{t(locale, 'analytics.consent.allow')}</button>
+            <button class="btn btn--outline" type="button" data-analytics-deny>{t(locale, 'analytics.consent.decline')}</button>
+          </div>
+          <p class="analytics-consent__status" data-analytics-status role="status" aria-live="polite"></p>
+        </aside>
+        <script>
+          const consentKey = 'devdarshan-analytics-consent';
+          const notice = document.querySelector<HTMLElement>('[data-analytics-consent]');
+          const status = notice?.querySelector<HTMLElement>('[data-analytics-status]');
+          const gtmId = notice?.dataset.gtmId;
+          const posthogKey = notice?.dataset.posthogKey;
+          const posthogHost = notice?.dataset.posthogHost;
+          let consent: string | null = null;
+          let posthogStarted = false;
+
+          try {
+            consent = localStorage.getItem(consentKey);
+          } catch (error) {
+            console.error('Unable to read analytics consent.', error);
+            if (status && notice) status.textContent = notice.dataset.saveError ?? '';
+          }
+
+          const isProductionHost = () => {
+            const host = notice?.dataset.siteHost?.replace(/^www\./, '');
+            return !!host && (window.location.hostname === host || window.location.hostname === `www.${host}`);
+          };
+
+          const showLoadError = (error: unknown) => {
+            console.error('Unable to load analytics.', error);
+            if (status && notice) {
+              status.textContent = notice.dataset.loadError ?? '';
+              notice.hidden = false;
+            }
+          };
+
+          const loadGoogleTagManager = () => {
+            if (!gtmId || !isProductionHost() || document.querySelector('[data-google-tag-manager]')) return;
+            const trackingWindow = window as Window & { dataLayer?: Record<string, unknown>[] };
+            const dataLayer = trackingWindow.dataLayer ?? [];
+            trackingWindow.dataLayer = dataLayer;
+            dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' });
+
+            const tag = document.createElement('script');
+            tag.async = true;
+            tag.dataset.googleTagManager = '';
+            tag.src = `https://www.googletagmanager.com/gtm.js?id=${encodeURIComponent(gtmId)}`;
+            tag.onerror = () => showLoadError(new Error('Google Tag Manager script failed to load.'));
+            document.head.append(tag);
+          };
+
+          const loadPostHog = async () => {
+            if (!posthogKey || !posthogHost || !isProductionHost() || posthogStarted) return;
+            posthogStarted = true;
+
+            try {
+              const { default: posthog } = await import('posthog-js');
+              posthog.init(posthogKey, {
+                api_host: posthogHost,
+                autocapture: false,
+                capture_pageview: true,
+                capture_pageleave: false,
+                capture_dead_clicks: false,
+                disable_session_recording: true,
+                disable_surveys: true,
+                capture_exceptions: false,
+              });
+            } catch (error) {
+              posthogStarted = false;
+              showLoadError(error);
+            }
+          };
+
+          const loadAnalytics = () => {
+            loadGoogleTagManager();
+            void loadPostHog();
+          };
+
+          const saveConsent = (value: 'granted' | 'denied') => {
+            try {
+              localStorage.setItem(consentKey, value);
+              return true;
+            } catch (error) {
+              console.error('Unable to save analytics consent.', error);
+              if (status && notice) status.textContent = notice.dataset.saveError ?? '';
+              return false;
+            }
+          };
+
+          if (consent === 'granted') {
+            if (notice) notice.hidden = true;
+            loadAnalytics();
+          } else if (consent === 'denied' && notice) {
+            notice.hidden = true;
+          }
+
+          notice?.querySelector<HTMLButtonElement>('[data-analytics-allow]')?.addEventListener('click', () => {
+            if (!saveConsent('granted')) return;
+            consent = 'granted';
+            notice.hidden = true;
+            loadAnalytics();
+          });
+
+          notice?.querySelector<HTMLButtonElement>('[data-analytics-deny]')?.addEventListener('click', () => {
+            const wasGranted = consent === 'granted';
+            if (!saveConsent('denied')) return;
+            consent = 'denied';
+            notice.hidden = true;
+            if (wasGranted) window.location.reload();
+          });
+
+          document.querySelector<HTMLButtonElement>('[data-analytics-preferences]')?.addEventListener('click', () => {
+            if (!notice) return;
+            notice.hidden = false;
+            notice.querySelector<HTMLButtonElement>('[data-analytics-allow]')?.focus();
+          });
+        </script>
+      </>
+    )}
   </body>
 </html>
